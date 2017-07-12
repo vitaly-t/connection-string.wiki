@@ -5,7 +5,7 @@ The `connection-string` protocol allows everything to be optional:
 ```
 abc://
 ```
-converts into:
+output:
 ```js
 {
     protocol: 'abc',
