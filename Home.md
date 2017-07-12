@@ -9,11 +9,14 @@ All output properties allow the following symbols: `a-z`, `A-Z`, `0-9`, `-`, `_`
 
 The `connection-string` protocol is ultimately flexible, and allows everything to be optional.
 
+See the examples below of how various parameters can be passed in, while skipping others.
+
 ### only the protocol
 
-ends with `://`
+ends with `://`, though supports 1 or more `/` symbols
 ```js
-parse('abc://'); //=> {protocol: 'abc'}
+parse('abc:/'); //=> {protocol: 'abc'}
+parse('abc:///'); //=> {protocol: 'abc'}
 ```
 
 ### protocol + server
