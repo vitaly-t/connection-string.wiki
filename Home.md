@@ -1,12 +1,6 @@
-|    property    | allowed symbols               | supports URL-encoded symbols |
-|:--------------:|:-----------------------------:|:----------------------------:|
-| protocol       | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
-| user           | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
-| password       | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
-| hostname       | any, except `:?/[]`           |              No              |
-| port           |                 |                            |
-| segments       |                 |                            |
-| params         |                 |                            |
+All properties (except `hostname` and `port`) allow the following symbols: `a-z`, `A-Z`, `0-9`, `-`, `_`, plus URL-encoded symbols.
+
+For the normal `hostname` you can use any letters, except `:`, `/`, `?`, `[` or `]`.
 
 The `connection-string` protocol allows everything to be optional.
 
