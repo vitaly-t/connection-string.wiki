@@ -7,7 +7,7 @@ All output properties allow the following symbols: `a-z`, `A-Z`, `0-9`, `-`, `_`
 
 ## optional use cases
 
-The `connection-string` protocol allows everything to be optional.
+The `connection-string` protocol is ultimately flexible, and allows everything to be optional.
 
 ### only the protocol
 
