@@ -2,8 +2,8 @@
 |:--------------:|:-----------------------------:|:----------------------------:|
 | protocol       | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
 | user           | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
-| password       |                 |                            |
-| hostname       |                 |                            |
+| password       | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
+| hostname       | any, except `:?/[]`           |              No              |
 | port           |                 |                            |
 | segments       |                 |                            |
 | params         |                 |                            |
