@@ -1,4 +1,4 @@
-The `connection-string` protocol allows everything to be optional:
+The `connection-string` protocol allows everything to be optional.
 
 ### only the protocol
 
