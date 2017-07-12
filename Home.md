@@ -11,7 +11,7 @@ The `connection-string` protocol is ultimately flexible, and allows everything t
 
 See the examples below of how various parameters can be passed in, while skipping others.
 
-### only the protocol
+### protocol only
 
 ends with `://`, though supports 1 or more `/` symbols
 ```js
@@ -19,7 +19,7 @@ parse('abc:/'); //=> {protocol: 'abc'}
 parse('abc:///'); //=> {protocol: 'abc'}
 ```
 
-### protocol + server
+### protocol + host + port
 
 ```js
 parse('abc://hostname:12345');
@@ -31,7 +31,7 @@ parse('abc://hostname:12345');
 }*/
 ```
 
-### the server only
+### hostname + port
 
 ```js
 parse('hostname:12345');
