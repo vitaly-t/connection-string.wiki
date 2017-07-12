@@ -1,3 +1,13 @@
+|    property    | allowed symbols               | supports URL-encoded symbols |
+|:--------------:|:-----------------------------:|:----------------------------:|
+| protocol       | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
+| user           | `a-z`, `A-Z`, `0-9`, `-`, `_` |              Yes             |
+| password       |                 |                            |
+| hostname       |                 |                            |
+| port           |                 |                            |
+| segments       |                 |                            |
+| params         |                 |                            |
+
 The `connection-string` protocol allows everything to be optional.
 
 ### only the protocol
