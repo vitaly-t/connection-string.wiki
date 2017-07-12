@@ -54,7 +54,7 @@ parse('hostname');
 
 ### port only
 
-starts with `:`
+starts with `:`, followed by digits
 ```js
 parse(':12345');
 /* => {
@@ -94,6 +94,19 @@ parse('?param1=value1&param2=value2');
         param1: value1,
         param2: value2
     }
+}*/
+```
+
+### hostname + segments
+
+Requires explicit distinction from the server name by using either `@` or `:`
+
+```js
+parse('abc://@/segment1/segment2');
+parse('abc://:/segment1/segment2');
+/* => {
+    protocol: 'abc',
+    segments: ['segment1', 'segment2']
 }*/
 ```
 
