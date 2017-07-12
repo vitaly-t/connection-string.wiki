@@ -51,53 +51,32 @@ parse(':12345');
 
 ### user only
 
-```
-username@
-```
-output:
 ```js
-{
-    user: 'username'
-}
+parse('username@'); //=> {user: 'username'}
 ```
 
 ### password only
 
-```
-:pass123@
-```
-output:
 ```js
-{
-    password: 'pass123'
-}
+parse(':pass123@'); //=> {password: 'pass123'}
 ```
 
 ### segments only
 
-```
-/segment1/segment2
-```
-output:
 ```js
-{
-    segments: ['segment1', 'segment2']
-}
+parse('/segment1/segment2'); => {segments: ['segment1', 'segment2']}
 ```
 
 ### parameters only
 
-```
-?param1=value1&param2=value2
-```
-output:
 ```js
-{
+parse('?param1=value1&param2=value2');
+/* => {
     params: {
         param1: value1,
         param2: value2
     }
-}
+}*/
 ```
 
 ## Invalid Examples
