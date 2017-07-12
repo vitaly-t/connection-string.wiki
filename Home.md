@@ -47,6 +47,36 @@ output:
 }
 ```
 
+### host only
+
+```
+hostname
+```
+output:
+```js
+{
+    host: 'hostname',
+    hostname: 'hostname',
+    segments: [],
+    params: {}
+}
+```
+
+### port only
+
+```
+:12345
+```
+output:
+```js
+{
+    host: ':12345',
+    port: 12345,
+    segments: [],
+    params: {}
+}
+```
+
 ### user only
 
 ```
