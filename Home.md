@@ -1,6 +1,6 @@
 All properties (except `hostname` and `port`) allow the following symbols: `a-z`, `A-Z`, `0-9`, `-`, `_`, plus URL-encoded symbols.
 
-For the normal `hostname` you can use any letters, except `:`, `/`, `?`, `[` or `]`.
+For the normal `hostname` you can use any letters, except `:`, `/`, `?`, `[` or `]`. And for the `port` you can only use digits.
 
 The `connection-string` protocol allows everything to be optional.
 
