@@ -1,4 +1,6 @@
-# Valid Examples
+The connection-string protocol allows everything to be optional.
+
+## Valid Examples
 
 * Using only the protocol:
 
@@ -30,7 +32,7 @@ hostname:port
 ?param1=value1&param2=value2
 ```
 
-# Invalid Examples
+## Invalid Examples
 
 * With protocol prefix, but without name:
 
