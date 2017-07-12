@@ -1,26 +1,36 @@
-The `connection-string` protocol allows everything to be optional.
+The `connection-string` protocol allows everything to be optional:
 
-## Valid Examples
-
-* Using only the protocol:
+* only the protocol:
 
 ```
 protocol://
 ```
 
-* Using only the protocol + server
+* the protocol + server
 
 ```
 protocol://hostname:port
 ```
 
-* Using the server only
+* the server only
 
 ```
 hostname:port
 ```
 
-* Using only segments
+* user only
+
+```
+username@
+```
+
+* password only
+
+```
+:password@
+```
+
+* only segments
 
 ```
 /segment1/segment2
