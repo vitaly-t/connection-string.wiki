@@ -8,9 +8,7 @@ abc://
 output:
 ```js
 {
-    protocol: 'abc',
-    segments: [],
-    params: {}
+    protocol: 'abc'
 }
 ```
 
@@ -25,9 +23,7 @@ output:
     protocol: 'abc',
     host: 'hostname:12345',
     hostname: 'hostname',
-    port: 12345,
-    segments: [],
-    params: {}
+    port: 12345
 }
 ```
 
@@ -41,9 +37,7 @@ output:
 {
     host: 'hostname:12345',
     hostname: 'hostname',
-    port: 12345,
-    segments: [],
-    params: {}
+    port: 12345
 }
 ```
 
@@ -56,9 +50,7 @@ output:
 ```js
 {
     host: 'hostname',
-    hostname: 'hostname',
-    segments: [],
-    params: {}
+    hostname: 'hostname'
 }
 ```
 
@@ -71,9 +63,7 @@ output:
 ```js
 {
     host: ':12345',
-    port: 12345,
-    segments: [],
-    params: {}
+    port: 12345
 }
 ```
 
@@ -86,8 +76,6 @@ output:
 ```js
 {
     user: 'username'
-    segments: [],
-    params: {}
 }
 ```
 
@@ -100,8 +88,6 @@ output:
 ```js
 {
     password: 'pass123'
-    segments: [],
-    params: {}
 }
 ```
 
@@ -113,8 +99,7 @@ output:
 output:
 ```js
 {
-    segments: ['segment1', 'segment2'],
-    params: {}
+    segments: ['segment1', 'segment2']
 }
 ```
 
@@ -126,7 +111,6 @@ output:
 output:
 ```js
 {
-    segments: [],
     params: {
         param1: value1,
         param2: value2
