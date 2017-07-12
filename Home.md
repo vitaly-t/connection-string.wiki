@@ -1,6 +1,11 @@
-All properties (except `hostname` and `port`) allow the following symbols: `a-z`, `A-Z`, `0-9`, `-`, `_`, plus URL-encoded symbols.
+## properties format
 
-For the normal `hostname` you can use any letters, except `:`, `/`, `?`, `[` or `]`. And for the `port` you can only use digits.
+All properties allow the following symbols: `a-z`, `A-Z`, `0-9`, `-`, `_`, plus URL-encoded symbols, with the exception of:
+
+* `hostname` doesn't support URL-encoded symbols. It also supports symbol `.` to allow IPv4 addresses, plus a special case for IPv6 addresses that can be in the form of `[2001:0db8::]`.
+* `port` allows only digits.
+
+## optional use cases
 
 The `connection-string` protocol allows everything to be optional.
 
