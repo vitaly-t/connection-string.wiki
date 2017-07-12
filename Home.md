@@ -2,6 +2,7 @@ The `connection-string` protocol allows everything to be optional.
 
 ### only the protocol
 
+ends with `://`
 ```js
 parse('abc://'); //=> {protocol: 'abc'}
 ```
@@ -41,6 +42,7 @@ parse('hostname');
 
 ### port only
 
+starts with `:`
 ```js
 parse(':12345');
 /* => {
@@ -51,24 +53,28 @@ parse(':12345');
 
 ### user only
 
+ends with `@`
 ```js
 parse('username@'); //=> {user: 'username'}
 ```
 
 ### password only
 
+starts with `:` and ends with `@`
 ```js
 parse(':pass123@'); //=> {password: 'pass123'}
 ```
 
 ### segments only
 
+starts with `/`
 ```js
 parse('/segment1/segment2'); => {segments: ['segment1', 'segment2']}
 ```
 
 ### parameters only
 
+starts with `?`
 ```js
 parse('?param1=value1&param2=value2');
 /* => {
