@@ -2,14 +2,8 @@ The `connection-string` protocol allows everything to be optional:
 
 ### only the protocol
 
-```
-abc://
-```
-output:
 ```js
-{
-    protocol: 'abc'
-}
+parse('abc://') //=> {protocol: 'abc'}
 ```
 
 ### the protocol + server
