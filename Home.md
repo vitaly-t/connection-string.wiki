@@ -3,7 +3,15 @@ The `connection-string` protocol allows everything to be optional:
 * only the protocol:
 
 ```
-protocol://
+abc://
+```
+converts into:
+```js
+{
+    protocol: 'abc',
+    segments: [],
+    params: {}
+}
 ```
 
 * the protocol + server
