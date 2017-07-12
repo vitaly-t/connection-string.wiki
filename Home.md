@@ -17,13 +17,34 @@ output:
 * the protocol + server
 
 ```
-protocol://hostname:port
+abc://hostname:12345
+```
+output:
+```js
+{
+    protocol: 'abc',
+    host: 'hostname:12345',
+    hostname: 'hostname',
+    port: 12345,
+    segments: [],
+    params: {}
+}
 ```
 
 * the server only
 
 ```
-hostname:port
+hostname:12345
+```
+output:
+```js
+{
+    host: 'hostname:12345',
+    hostname: 'hostname',
+    port: 12345,
+    segments: [],
+    params: {}
+}
 ```
 
 * user only
@@ -31,11 +52,27 @@ hostname:port
 ```
 username@
 ```
+output:
+```js
+{
+    user: 'username'
+    segments: [],
+    params: {}
+}
+```
 
 * password only
 
 ```
-:password@
+:pass123@
+```
+output:
+```js
+{
+    password: 'pass123'
+    segments: [],
+    params: {}
+}
 ```
 
 * only segments
@@ -43,11 +80,28 @@ username@
 ```
 /segment1/segment2
 ```
+output:
+```js
+{
+    segments: ['segment1', 'segment2'],
+    params: {}
+}
+```
 
 * Using only parameters
 
 ```
 ?param1=value1&param2=value2
+```
+output:
+```js
+{
+    segments: [],
+    params: {
+        param1: value1,
+        param2: value2
+    }
+}
 ```
 
 ## Invalid Examples
