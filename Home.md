@@ -8,7 +8,7 @@ parse('abc://'); //=> {protocol: 'abc'}
 
 ### protocol + server
 
-```
+```js
 parse('abc://hostname:12345');
 /* {
     protocol: 'abc',
