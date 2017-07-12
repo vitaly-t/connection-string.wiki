@@ -1,6 +1,6 @@
 The `connection-string` protocol allows everything to be optional:
 
-* only the protocol:
+### only the protocol
 
 ```
 abc://
@@ -14,7 +14,7 @@ output:
 }
 ```
 
-* the protocol + server
+### the protocol + server
 
 ```
 abc://hostname:12345
@@ -31,7 +31,7 @@ output:
 }
 ```
 
-* the server only
+### the server only
 
 ```
 hostname:12345
@@ -47,7 +47,7 @@ output:
 }
 ```
 
-* user only
+### user only
 
 ```
 username@
@@ -61,7 +61,7 @@ output:
 }
 ```
 
-* password only
+### password only
 
 ```
 :pass123@
@@ -75,7 +75,7 @@ output:
 }
 ```
 
-* only segments
+### segments only
 
 ```
 /segment1/segment2
@@ -88,7 +88,7 @@ output:
 }
 ```
 
-* Using only parameters
+### parameters only
 
 ```
 ?param1=value1&param2=value2
