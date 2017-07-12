@@ -10,7 +10,8 @@ parse('abc://'); //=> {protocol: 'abc'}
 
 ```js
 parse('abc://hostname:12345');
-/* {
+/* =>
+{
     protocol: 'abc',
     host: 'hostname:12345',
     hostname: 'hostname',
@@ -20,16 +21,15 @@ parse('abc://hostname:12345');
 
 ### the server only
 
-```
-hostname:12345
-```
-output:
 ```js
+parse('hostname:12345');
+/* =>
 {
     host: 'hostname:12345',
     hostname: 'hostname',
     port: 12345
 }
+*/
 ```
 
 ### host only
