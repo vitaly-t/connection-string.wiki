@@ -3,22 +3,19 @@ The `connection-string` protocol allows everything to be optional:
 ### only the protocol
 
 ```js
-parse('abc://') //=> {protocol: 'abc'}
+parse('abc://'); //=> {protocol: 'abc'}
 ```
 
-### the protocol + server
+### protocol + server
 
 ```
-abc://hostname:12345
-```
-output:
-```js
-{
+parse('abc://hostname:12345');
+/* {
     protocol: 'abc',
     host: 'hostname:12345',
     hostname: 'hostname',
     port: 12345
-}
+}*/
 ```
 
 ### the server only
