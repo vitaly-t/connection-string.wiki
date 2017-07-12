@@ -69,7 +69,7 @@ parse(':pass123@'); //=> {password: 'pass123'}
 
 starts with `/`
 ```js
-parse('/segment1/segment2'); => {segments: ['segment1', 'segment2']}
+parse('/segment1/segment2'); //=> {segments: ['segment1', 'segment2']}
 ```
 
 ### parameters only
