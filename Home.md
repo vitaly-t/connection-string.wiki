@@ -9,7 +9,7 @@ Special considerations are for the format of `hostname` and `port`:
 
 ## optional format
 
-The `connection-string` protocol is ultimately flexible, and allows everything to be optional.
+The `connection-string` protocol is ultimately flexible, and allows __everything__ to be optional.
 
 See the examples below of how various parameters can be passed in, while skipping others.
 
