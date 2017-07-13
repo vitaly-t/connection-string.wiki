@@ -1,6 +1,6 @@
 ## properties format
 
-The URL syntax is compliant with [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), including support for special symbols `-_.+!*'()$`, as well as URL-encoded symbols.
+The URL syntax is compliant with [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), including support for special symbols `-_.+!*'()$`, as well as [URL-encoded symbols].
 
 Special considerations are for the format of `hostname` and `port`:
 
@@ -120,3 +120,6 @@ parse('abc://?param1=one&param2=two');
     }
 }*/
 ```
+
+[URL-encoded symbols]:https://www.w3schools.com/tags/ref_urlencode.asp
+
