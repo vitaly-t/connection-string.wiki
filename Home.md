@@ -121,5 +121,7 @@ parse('abc://?param1=one&param2=two');
 }*/
 ```
 
+The list of examples above shows only the most interesting cases, but you can combine them as you want, and the parser will recognize the right settings.
+
 [URL-encoded symbols]:https://www.w3schools.com/tags/ref_urlencode.asp
 
