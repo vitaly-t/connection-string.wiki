@@ -1,10 +1,10 @@
 ## properties format
 
-Supported URL syntax is compliant with [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), which includes support for special symbols `-_.+!*'()$`, as well as URL-encoded symbols.
+The URL syntax is compliant with [RFC3986](https://www.ietf.org/rfc/rfc3986.txt), including support for special symbols `-_.+!*'()$`, as well as URL-encoded symbols.
 
 Special consideration is made for the format of `hostname` and `port`:
 
-* `hostname` only supports letters, plus `-.`, to allow hyphens and IPv4 addresses. When `hostname` starts with `[`, it is treated as a special case that represents an IPv6 address, like this: `[2001:0db8::]`
+* `hostname` only supports letters, plus `0-9.-` for hyphened names and IPv4 addresses. When `hostname` starts with `[`, it is a special case of an IPv6 address; example: `[2001:0db8::]`.
 * `port` allows digits only.
 
 ## optional use cases
