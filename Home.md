@@ -4,7 +4,7 @@ The URL syntax is compliant with [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt
 
 Special considerations are for the format of `hostname` and `port`:
 
-* `hostname` only supports letters, plus `0-9.-` for hyphened names and IPv4 addresses. When `hostname` starts with `[`, it is a special case of an IPv6 address; example: `[2001:0db8::]`.
+* `hostname` only supports letters, plus `0-9.-` for hyphened names and IPv4 addresses. When `hostname` starts with `[`, it is a special case of an IPv6 address. Example: `[2001:0db8::]`.
 * `port` allows digits only.
 
 ## optional use cases
