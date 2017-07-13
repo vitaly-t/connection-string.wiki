@@ -11,10 +11,6 @@ Special considerations are for the format of `hostname` and `port`:
 
 The `connection-string` protocol is ultimately flexible, and allows everything to be optional.
 
-```
-protocol://user:password@hostname:12345/seg1/seg2?p1=val1&p2=val2
-```
-
 See the examples below of how various parameters can be passed in, while skipping others.
 
 #### protocol only
