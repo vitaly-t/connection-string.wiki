@@ -11,7 +11,7 @@ The `connection-string` protocol is ultimately flexible, and allows everything t
 
 See the examples below of how various parameters can be passed in, while skipping others.
 
-### protocol only
+#### protocol only
 
 ends with `://`, though supports 1 or more `/` symbols
 ```js
@@ -19,7 +19,7 @@ parse('abc:/'); //=> {protocol: 'abc'}
 parse('abc:///'); //=> {protocol: 'abc'}
 ```
 
-### protocol + hostname + port
+#### protocol + hostname + port
 
 ```js
 parse('abc://server:12345');
@@ -31,7 +31,7 @@ parse('abc://server:12345');
 }*/
 ```
 
-### hostname + port
+#### hostname + port
 
 ```js
 parse('server:12345');
@@ -42,7 +42,7 @@ parse('server:12345');
 }*/
 ```
 
-### hostname only
+#### hostname only
 
 ```js
 parse('server');
@@ -52,7 +52,7 @@ parse('server');
 }*/
 ```
 
-### port only
+#### port only
 
 starts with `:`, followed by digits
 ```js
@@ -63,28 +63,28 @@ parse(':12345');
 }*/
 ```
 
-### user only
+#### user only
 
 ends with `@`
 ```js
 parse('username@'); //=> {user: 'username'}
 ```
 
-### password only
+#### password only
 
 starts with `:` and ends with `@`
 ```js
 parse(':pass123@'); //=> {password: 'pass123'}
 ```
 
-### segments only
+#### segments only
 
 starts with `/`
 ```js
 parse('/segment1/segment2'); //=> {segments: ['segment1', 'segment2']}
 ```
 
-### parameters only
+#### parameters only
 
 starts with `?`
 ```js
@@ -97,7 +97,7 @@ parse('?param1=value1&param2=value2');
 }*/
 ```
 
-### hostname + segments
+#### hostname + segments
 
 it is a special case that requires use of `@` or `:` for distinction from `hostname`.
 
