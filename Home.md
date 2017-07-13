@@ -7,7 +7,7 @@ Special considerations are for the format of `hostname` and `port`:
 * `hostname` only supports letters, plus `0-9.-` for hyphened names and IPv4 addresses. When `hostname` starts with `[`, it is a special case of an IPv6 address. Example: `[2001:0db8::]`.
 * `port` allows digits only.
 
-## optional use cases
+## optional format
 
 The `connection-string` protocol is ultimately flexible, and allows everything to be optional.
 
