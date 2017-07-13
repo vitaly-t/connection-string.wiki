@@ -11,7 +11,7 @@ Special considerations are for the format of `hostname` and `port`:
 
 The `connection-string` protocol is ultimately flexible, and allows __everything__ to be optional.
 
-See the examples below of how various parameters can be passed in, while skipping others.
+See from examples below how various parameters can be passed in, while skipping others.
 
 #### protocol only
 
