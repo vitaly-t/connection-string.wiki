@@ -99,7 +99,7 @@ parse('?param1=value1&param2=value2');
 
 ### hostname + segments
 
-Requires explicit distinction from the server name by using either `@` or `:`
+it is a special case that requires use of `@` or `:` for distinction from `hostname`.
 
 ```js
 parse('abc://@/segment1/segment2');
