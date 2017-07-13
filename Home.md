@@ -15,10 +15,9 @@ See the examples below of how various parameters can be passed in, while skippin
 
 #### protocol only
 
-ends with `://`, though supports 1 or more `/` symbols
+ends with `://`
 ```js
-parse('abc:/'); //=> {protocol: 'abc'}
-parse('abc:///'); //=> {protocol: 'abc'}
+parse('abc://'); //=> {protocol: 'abc'}
 ```
 
 #### protocol + hostname + port
@@ -99,23 +98,12 @@ parse('?param1=value1&param2=value2');
 }*/
 ```
 
-#### hostname + segments
-
-it is a special case that requires use of `@` or `:` for distinction from `hostname`.
+#### protocol + segments
 
 ```js
-parse('abc://@/segment1/segment2');
-parse('abc://:/segment1/segment2');
+parse('abc:///segment1/segment2');
 /* => {
     protocol: 'abc',
     segments: ['segment1', 'segment2']
 }*/
-```
-
-## Invalid Examples
-
-* With protocol prefix, but without name:
-
-```
-://
 ```
