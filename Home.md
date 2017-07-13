@@ -19,14 +19,14 @@ parse('abc:/'); //=> {protocol: 'abc'}
 parse('abc:///'); //=> {protocol: 'abc'}
 ```
 
-### protocol + host + port
+### protocol + hostname + port
 
 ```js
-parse('abc://hostname:12345');
+parse('abc://server:12345');
 /* => {
     protocol: 'abc',
-    host: 'hostname:12345',
-    hostname: 'hostname',
+    host: 'server:12345',
+    hostname: 'server',
     port: 12345
 }*/
 ```
@@ -34,21 +34,21 @@ parse('abc://hostname:12345');
 ### hostname + port
 
 ```js
-parse('hostname:12345');
+parse('server:12345');
 /* => {
-    host: 'hostname:12345',
-    hostname: 'hostname',
+    host: 'server:12345',
+    hostname: 'server',
     port: 12345
 }*/
 ```
 
-### host only
+### hostname only
 
 ```js
-parse('hostname');
+parse('server');
 /* => {
-    host: 'hostname',
-    hostname: 'hostname'
+    host: 'server',
+    hostname: 'server'
 }*/
 ```
 
