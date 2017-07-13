@@ -107,3 +107,16 @@ parse('abc:///segment1/segment2');
     segments: ['segment1', 'segment2']
 }*/
 ```
+
+#### protocol + parameters
+
+```js
+parse('abc://?param1=one&param2=two');
+/* => {
+    protocol: 'abc',
+    params: {
+        param1: 'one',
+        param2: 'two'
+    }
+}*/
+```
