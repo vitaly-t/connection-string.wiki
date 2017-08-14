@@ -1,6 +1,6 @@
 ## properties format
 
-The URL syntax is compliant with [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), including support for special symbols `-_.+!*'()$`, as well as [URL-encoded symbols].
+The URL syntax is compliant with [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), including support for special symbols `-_.+!*'()$`, as well as [URL-encoded symbols]. This module extends such syntax for the `protocol` also.
 
 Special considerations are for the format of `hostname` and `port`:
 
