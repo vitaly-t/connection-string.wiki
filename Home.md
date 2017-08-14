@@ -18,6 +18,7 @@ See from examples below how various parameters can be passed in, while skipping 
 ends with `://`
 ```js
 parse('abc://'); //=> {protocol: 'abc'}
+parse('my%20protocol://'); //=> {protocol: 'my protocol'}
 ```
 
 #### protocol + hostname + port
