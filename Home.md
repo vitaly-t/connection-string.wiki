@@ -1,11 +1,7 @@
-## properties format
-
-The URL extends on [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), by adding the following:
+The URL spec extends on [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), by adding the following:
 
 * Multiple-hosts support, in the form of `hostA:123,hostB:456,hostC:789`
 * Supports Unicode symbols within the `protocol` section
-
-Special considerations are for the format of `hostname` and `port`:
 
 ## optional format
 
