@@ -5,7 +5,7 @@ The URL spec extends on [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), by add
 
 ## optional format
 
-The `connection-string` protocol is ultimately flexible, and allows <u>everything</u> to be optional.
+The `connection-string` protocol is ultimately flexible, and allows __everything__ to be optional.
 
 See from examples below how various parameters can be passed in, while skipping others.
 
