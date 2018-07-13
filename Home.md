@@ -1,11 +1,11 @@
 ## properties format
 
-The URL syntax is compliant with [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), including support for special symbols `-_.+!*'()$`, as well as [URL-encoded symbols]. This module extends such syntax for the `protocol` also.
+The URL extends on [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), by adding the following:
+
+* Multiple-hosts support, in the form of `hostA:123,hostB:456,hostC:789`
+* Supports Unicode symbols within the `protocol` section
 
 Special considerations are for the format of `hostname` and `port`:
-
-* `hostname` only supports letters, plus `0-9.-` for hyphened names and IPv4 addresses. When `hostname` starts with `[`, it is a special case of an IPv6 address. Example: `[2001:0db8::]`.
-* `port` allows digits only, and it can be 0 or greater.
 
 ## optional format
 
@@ -27,9 +27,7 @@ parse('my%20protocol://'); //=> {protocol: 'my protocol'}
 parse('abc://server:12345');
 /* => {
     protocol: 'abc',
-    host: 'server:12345',
-    hostname: 'server',
-    port: 12345
+    hosts: [{name: 'server', port: 12345}]
 }*/
 ```
 
@@ -38,9 +36,7 @@ parse('abc://server:12345');
 ```js
 parse('server:12345');
 /* => {
-    host: 'server:12345',
-    hostname: 'server',
-    port: 12345
+    hosts: [{name: 'server', port: 12345}]
 }*/
 ```
 
@@ -49,8 +45,7 @@ parse('server:12345');
 ```js
 parse('server');
 /* => {
-    host: 'server',
-    hostname: 'server'
+    hosts: [{name: 'server'}]
 }*/
 ```
 
@@ -60,8 +55,7 @@ starts with `:`, followed by digits
 ```js
 parse(':12345');
 /* => {
-    host: ':12345',
-    port: 12345
+    hosts: [{port: 12345}]
 }*/
 ```
 
