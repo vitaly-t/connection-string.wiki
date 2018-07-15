@@ -23,7 +23,7 @@ parse('my%20protocol://'); //=> {protocol: 'my protocol'}
 parse('abc://server:12345');
 /* => {
     protocol: 'abc',
-    hosts: [{name: 'server', port: 12345}]
+    hosts: [{name: 'server', port: 12345, isIPv6: false}]
 }*/
 ```
 
@@ -32,7 +32,7 @@ parse('abc://server:12345');
 ```js
 parse('server:12345');
 /* => {
-    hosts: [{name: 'server', port: 12345}]
+    hosts: [{name: 'server', port: 12345, isIPv6: false}]
 }*/
 ```
 
@@ -41,7 +41,7 @@ parse('server:12345');
 ```js
 parse('server');
 /* => {
-    hosts: [{name: 'server'}]
+    hosts: [{name: 'server', isIPv6: false}]
 }*/
 ```
 
