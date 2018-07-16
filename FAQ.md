@@ -12,5 +12,5 @@ Object.defineProperty(ConnectionString.prototype, 'defaultHost', {
 });
 ```
 
-Now you can access `defaultHost` for any object of type `ConnectionString` that you create, which will give you the full host name, or `undefined`, if there were no hosts specified.
+Now you can access property `defaultHost` for any object of type `ConnectionString` that you create, which will give you the full host name, or `undefined`, if there were no hosts specified.
 
