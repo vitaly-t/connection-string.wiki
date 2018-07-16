@@ -1,6 +1,6 @@
 **Q:** I only want to use the full host name, and only from single-host connection strings. What is the simplest way to do it?
 
-**A:** You can, for example, extend type `ConnectionString` with a dynamic property, like this:
+**A:** You can, for example, extend class `ConnectionString` with a dynamic property, like this:
 
 ```js
 const ConnectionString = require('connection-string');
