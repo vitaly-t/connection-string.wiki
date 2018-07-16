@@ -5,12 +5,12 @@
 ```js
 const ConnectionString = require('connection-string');
 
-Object.defineProperty(ConnectionString.prototype, 'defaultHost', {
+Object.defineProperty(ConnectionString.prototype, 'firstHost', {
     get: function () {
         return this.hosts && this.hosts[0].toString();
     }
 });
 ```
 
-Now you can access property `defaultHost` for any object of type `ConnectionString` that you create, which will give you the full host name, or `undefined`, if there were no hosts specified.
+Now you can access property `firstHost` for any object of type `ConnectionString` that you create, which will give you the full host name, or `undefined`, if there were no hosts specified.
 
