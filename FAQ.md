@@ -21,7 +21,7 @@ Now you can access property `firstHost` for any object of type `ConnectionString
 **A:** URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
 
 ```js
-const cs = new ConnectionString('your connection string here');
+const cs = new ConnectionString(/* your connection string here */);
 
 const encodedUser = cs.user ? encodeURIComponent(cs.user) : '';
 const encodedPassword = cs.password ? encodeURIComponent(cs.password) : '';
