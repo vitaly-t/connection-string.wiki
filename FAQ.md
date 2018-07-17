@@ -1,4 +1,4 @@
-**Q:** I only want to use the full host name, and only from single-host connection strings. Is there a way to simplify such usage scenario?
+**Q:** I only want to use the full host name, and only for single-host connection strings. Is there a way to simplify such usage scenario?
 
 **A:** You can, for example, extend type `ConnectionString` with a dynamic property, like this:
 
