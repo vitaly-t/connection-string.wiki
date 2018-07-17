@@ -3,6 +3,8 @@ The URL spec extends on [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), by add
 * Multiple-hosts support, in the form of `hostA:123,hostB:456,hostC:789`
 * Supports Unicode symbols within the `protocol` section
 
+See also: [Frequently Asked Questions](https://github.com/vitaly-t/connection-string/wiki/FAQ).
+
 ## optional format
 
 The `connection-string` protocol is ultimately flexible, and allows __everything__ to be optional.
