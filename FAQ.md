@@ -14,3 +14,15 @@ Object.defineProperty(ConnectionString.prototype, 'firstHost', {
 
 Now you can access property `firstHost` for any object of type `ConnectionString` that you create, which will give you the full first host name, or `undefined`, if there were no hosts specified.
 
+---
+
+**Q:** The type of server that I'm using supports URL-encoded `user` and `password` parameters, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
+
+**A:** The process of URL encoding/decoding is safely symmetric, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
+
+```js
+const cs = new ConnectionString('your connection string here');
+
+const encodedUser = cs.user ? encodeURIComponent(cs.user) : '';
+const encodedPassword = cs.password ? encodeURIComponent(cs.password) : '';
+```
