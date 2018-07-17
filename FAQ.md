@@ -16,7 +16,7 @@ Now you can access property `firstHost` for any object of type `ConnectionString
 
 ---
 
-**Q:** The type of server that I'm using supports URL-encoded `user` and `password` parameters, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
+**Q:** The type of server that I'm using, natively supports URL-encoded `user` and `password`, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
 
 **A:** URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
 
