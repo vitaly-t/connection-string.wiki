@@ -138,7 +138,7 @@ parse('name@/first/second');
 }*/
 ```
 
-The list of examples above shows only the most interesting cases, but you can combine them as you want, and the parser will recognize all the right parameters.
+The list of examples above shows only the most interesting cases, but you can combine them as you like, and the parser will recognize all the right parameters.
 
 [URL-encoded symbols]:https://www.w3schools.com/tags/ref_urlencode.asp
 
