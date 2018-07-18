@@ -2,7 +2,7 @@ This library can easily replace any custom implementation that's in use by many 
 
 Ideally, those drivers should use this library internally, and provide their own specifics alongside. And while this may not be readily available, applications that use those drivers can still benefit from using `connection-string` directly.
 
-Here's a list of simplified adapters, for the most popular drivers, converting a connection string into a proprietary connection string or object.
+Here's a list of simplified adapters, for the most popular drivers, converting a connection string into a proprietary connection string or object as supported by the driver.
 
 <details>
 <summary>Node-Postgres</summary>
