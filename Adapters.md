@@ -90,4 +90,7 @@ function get_MSSQL_connection() {
     return cs.toString();
 }
 ```
+
+Alternatively, you can create a connection config object, which is also supported by the driver.
+
 </details>
