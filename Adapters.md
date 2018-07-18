@@ -4,12 +4,8 @@ Ideally, those drivers should adopt this library, providing their own specifics 
 
 Here's a list of simple adapters that convert a connection string into a proprietary connection object, for the most popular drivers.
 
-## `node-postgres`
-
-Converting a generic connection string into a connection object supported by [node-postgres].
-
 <details>
-<summary><b>Example</b></summary>
+<summary>node-postgres</summary>
 
 ```js
 const cs = new ConnectionString('postgres://...your connection string...');
@@ -29,14 +25,13 @@ function connectionObjectFromString() {
     };
 }
 ```
+
+For more details see [node-postgres].
+
 </details>
 
-## `MySQL`
-
-Converting a generic connection string into a connection object supported by [mysql].
-
 <details>
-<summary><b>Example</b></summary>
+<summary>MySQL</summary>
 
 ```js
 const cs = new ConnectionString('mysql://...your connection string...');
@@ -55,6 +50,9 @@ function connectionObjectFromString() {
     };
 }
 ```
+
+For more details see [MySQL connection options](https://github.com/mysqljs/mysql#connection-options).
+
 </details>
 
 [node-postgres]:https://github.com/brianc/node-postgres
