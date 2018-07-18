@@ -11,8 +11,6 @@ Here's a list of simple adapters that convert a connection string into a proprie
 Example of converting a generic connection string into a valid connection object supported by the [node-postgres] driver.
 
 ```js
-/* being written */
-
 const cs = new ConnectionString('postgres://...your connection string...');
 
 function convertConnectionString() {
