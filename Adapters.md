@@ -19,7 +19,8 @@ function convertConnectionString() {
         port: cs.hosts && cs.hosts[0].port,
         database: cs.segments && cs.segments[0],
         user: cs.user,
-        password: cs.password
+        password: cs.password,
+        ssl: cs.params && Boolean(cs.params.ssl)
     };
 }
 
