@@ -61,7 +61,7 @@ For more details see [MySQL connection options](https://github.com/mysqljs/mysql
 <summary>MongoDB</summary>
 <br/>
 
-MongoDB connection syntax is 100% compatible with this library, and it only supports connection strings.
+MongoDB connection syntax is 100% compatible with this library, while supporting strings only.
 
 What makes it still valuable to use this library, is smart default values injection into the connection string, plus you can independently access all the connection parameters whenever you want.
 
