@@ -26,7 +26,7 @@ function connectionObjectFromString() {
 }
 ```
 
-For more details see [node-postgres].
+For more details see [node-postgres connection options](https://node-postgres.com/features/connecting).
 
 </details>
 
@@ -54,6 +54,3 @@ function connectionObjectFromString() {
 For more details see [MySQL connection options](https://github.com/mysqljs/mysql#connection-options).
 
 </details>
-
-[node-postgres]:https://github.com/brianc/node-postgres
-[mysql]:https://github.com/mysqljs/mysql
