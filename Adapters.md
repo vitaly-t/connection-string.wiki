@@ -80,19 +80,14 @@ function get_mongoDB_connection() {
 <summary>MS-SQL</summary>
 <br/>
 
-Through a simple adapter we can start using the standard URL connection string for MS-SQL databases, which currently relies on its own proprietary connection string:
+Latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports connection strings that are 100% compatible with this library, so you can still use it for injecting default values in an easy way, and to be able to access connection parameters from the string independently.
 
 ```js
 const cs = new ConnectionString('mssql://...your connection string...');
 
 function get_MSSQL_connection() {
-    const props = {
-        'Data Source': cs.hosts ? 'tcp:' + cs.hosts[0].name + ',' + cs.hosts[0].port,
-        'Initial Catalog': cs.segments && cs.segments[0],
-        'User Id': cs.user,
-        'Password': cs.password
-    };
-    return Object.keys(props).filter(a => props[a]).map(b => b + '=' + props[b]).join(';');
+    cs.setDefaults({ user: 'default-user', password: 'default-password', /* etc...*/ });
+    return cs.toString();
 }
 ```
 </details>
