@@ -54,3 +54,22 @@ function getConnectionObject() {
 For more details see [MySQL connection options](https://github.com/mysqljs/mysql#connection-options).
 
 </details>
+
+<details>
+<summary>MongoDB</summary>
+
+MongoDB connection syntax is 100% compatible with this library, and it only supports connection strings.
+
+What makes it valuable to still use this library, is an intelligent approach to injecting all default values
+into the connection string.
+
+```js
+const cs = new ConnectionString('mongodb://...your connection string...');
+
+function get_mongoDB_connection() {
+    cs.setDefaults({ user: 'default-user', password: 'default-password', /* etc...*/ });
+    return cs.toString();
+}
+```
+
+</details>
