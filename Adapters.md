@@ -6,6 +6,7 @@ Here's a list of simple adapters that convert a connection string into a proprie
 
 <details>
 <summary>node-postgres</summary>
+<br/>
 
 ```js
 const cs = new ConnectionString('postgres://...your connection string...');
@@ -32,6 +33,7 @@ For more details see [node-postgres connection options](https://node-postgres.co
 
 <details>
 <summary>MySQL</summary>
+<br/>
 
 ```js
 const cs = new ConnectionString('mysql://...your connection string...');
