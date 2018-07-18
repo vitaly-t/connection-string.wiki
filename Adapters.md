@@ -20,7 +20,12 @@ function convertConnectionString() {
         database: cs.segments && cs.segments[0],
         user: cs.user,
         password: cs.password,
-        ssl: cs.params && Boolean(cs.params.ssl)
+        ssl: (cs.params && 'ssl' in cs.params) ? Boolean(cs.params.ssl) : undefined,
+        poolSize: cs.params && 'poolSize' in cs.params ? Number(cs.params.poolSize) : undefined
+        application_name: cs.params && cs.params.application_name
+
+        /* etc, there are many more parameters supported */
+
     };
 }
 
