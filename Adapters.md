@@ -84,14 +84,13 @@ function get_mongoDB_connection() {
 const cs = new ConnectionString('mssql://...your connection string...');
 
 function get_MSSQL_connection() {
-/* being written */
+    const props = {
+        'Data Source': cs.hosts ? 'tcp:' + cs.hosts[0].name + ',' + cs.hosts[0].port,
+        'Initial Catalog': cs.segments && cs.segments[0],
+        'User Id': cs.user,
+        'Password': cs.password
+    };
+    return Object.keys(props).filter(a => props[a]).map(b => b + '=' + props[b]).join(';');
 }
 ```
-/*
-const parser = require('mssql-connection-string');
-
-const connectionString = "Data Source=tcp:database.com,1433;Initial Catalog=numbers;User Id=service@database.com;Password=qwerty;";
-
-const knexDb = parser(connectionString);
-*/
 </details>
