@@ -17,7 +17,7 @@ const cs = new ConnectionString('postgres://...your connection string...');
 
 function convertConnectionString() {
     return {
-        host: cs.hosts && cs.hosts[0].name, /* driver does not support multiple hosts yet */
+        host: cs.hosts && cs.hosts[0].name,
         port: cs.hosts && cs.hosts[0].port,
         database: cs.segments && cs.segments[0],
         user: cs.user,
