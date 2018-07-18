@@ -80,7 +80,7 @@ function get_mongoDB_connection() {
 <summary>MS-SQL</summary>
 <br/>
 
-Through a simple adapter we can start using the standard URL connection string for MS-SQL databases, which currently employ only its own proprietary connection string.
+Through a simple adapter we can start using the standard URL connection string for MS-SQL databases, which currently relies on its own proprietary connection string:
 
 ```js
 const cs = new ConnectionString('mssql://...your connection string...');
