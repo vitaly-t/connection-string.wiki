@@ -5,7 +5,7 @@ Ideally, those drivers should adopt this library, providing their own specifics 
 Here's a list of simple adapters that convert a connection string into a proprietary connection object, for the most popular drivers:
 
 <details>
-<summary>node-postgres</summary>
+<summary>Node-Postgres</summary>
 <br/>
 
 ```js
