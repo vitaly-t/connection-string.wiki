@@ -10,7 +10,7 @@ Converting a generic connection string into a connection object supported by [no
 
 <details>
 <summary><b>Example</b></summary>
-<br/>
+
 ```js
 const cs = new ConnectionString('postgres://...your connection string...');
 
