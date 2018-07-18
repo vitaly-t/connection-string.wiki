@@ -4,8 +4,6 @@ Ideally, those drivers should adopt this library, providing their own specifics 
 
 Here's a list of simple adapters that convert a connection string into a proprietary connection object, for the most popular drivers.
 
----
-
 ## `node-postgres`
 
 Converting a generic connection string into a connection object supported by [node-postgres].
