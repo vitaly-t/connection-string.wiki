@@ -45,7 +45,7 @@ function get_MySQL_connection() {
         database: cs.segments && cs.segments[0],
         user: cs.user,
         password: cs.password,
-        timezone: cs.params && cs.params.ssl
+        timezone: cs.params && cs.params.timezone
 
         /* etc, many other URL parameters that are supported */
 
