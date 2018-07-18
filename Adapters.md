@@ -57,6 +57,7 @@ For more details see [MySQL connection options](https://github.com/mysqljs/mysql
 
 <details>
 <summary>MongoDB</summary>
+<br/>
 
 MongoDB connection syntax is 100% compatible with this library, and it only supports connection strings.
 
