@@ -8,6 +8,9 @@ Here's a list of simple adapters that convert a connection string into a proprie
 
 Converting a generic connection string into a connection object supported by [node-postgres].
 
+<details>
+<summary><b>Example</b></summary>
+<br/>
 ```js
 const cs = new ConnectionString('postgres://...your connection string...');
 
@@ -25,7 +28,7 @@ function connectionObjectFromString() {
 
     };
 }
-
 ```
+</details>
 
 [node-postgres]:https://github.com/brianc/node-postgres
