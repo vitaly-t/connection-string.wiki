@@ -75,3 +75,23 @@ function get_mongoDB_connection() {
 ```
 
 </details>
+
+<details>
+<summary>MS-SQL</summary>
+<br/>
+
+```js
+const cs = new ConnectionString('mssql://...your connection string...');
+
+function get_MSSQL_connection() {
+/* being written */
+}
+```
+/*
+const parser = require('mssql-connection-string');
+
+const connectionString = "Data Source=tcp:database.com,1433;Initial Catalog=numbers;User Id=service@database.com;Password=qwerty;";
+
+const knexDb = parser(connectionString);
+*/
+</details>
