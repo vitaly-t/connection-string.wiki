@@ -1,6 +1,6 @@
-This library can easily replace any custom implementation that's in use by so many drivers today.
+This library can easily replace any custom implementation that's in use by many drivers today.
 
-Ideally, those drivers should adopt this library, providing their own specifics alongside. And while such change may not be readily available, applications that use those still can benefit from using `connection-string` directly.
+Ideally, those drivers should adopt this library, and provide their own specifics alongside. And while such change may not be readily available, applications that use those can still benefit from using `connection-string` directly.
 
 Here's a list of simplified adapters, for the most popular drivers, converting a connection string into a proprietary connection string/object:
 
