@@ -65,9 +65,7 @@ For more details see [MySQL connection options](https://github.com/mysqljs/mysql
 <summary>MongoDB</summary>
 <br/>
 
-MongoDB connection syntax is 100% compatible with this library, while supporting strings only.
-
-What makes it still valuable to use this library, is smart default values injection into the connection string, plus you can independently access all the connection parameters whenever you want.
+MongoDB connection syntax is 100% compatible with this library, while supporting strings only. But you can still use this library for injecting default values, and to independently access the connection parameters.
 
 ```js
 const cs = new ConnectionString('mongodb://...your connection string...');
@@ -84,7 +82,7 @@ function get_mongoDB_connection() {
 <summary>MS-SQL</summary>
 <br/>
 
-Latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports connection strings that are 100% compatible with this library, so you can still use it for injecting default values in an easy way, and to be able to access connection parameters from the string independently.
+Latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports connection strings that are 100% compatible with this library, but you can still use it for injecting default values in an easy way, and to be able to access connection parameters from the string independently.
 
 ```js
 const cs = new ConnectionString('mssql://...your connection string...');
