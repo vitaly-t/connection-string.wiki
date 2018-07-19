@@ -17,7 +17,7 @@ function get_PostgreSQL_connection() {
     return {
         host: cs.hosts && cs.hosts[0].name,
         port: cs.hosts && cs.hosts[0].port,
-        database: cs.segments && cs.segments[0],
+        database: cs.path && cs.path[0],
         user: cs.user,
         password: cs.password,
         ssl: (cs.params && 'ssl' in cs.params) ? Boolean(cs.params.ssl) : undefined,
@@ -46,7 +46,7 @@ function get_MySQL_connection() {
     return {
         host: cs.hosts && cs.hosts[0].name,
         port: cs.hosts && cs.hosts[0].port,
-        database: cs.segments && cs.segments[0],
+        database: cs.path && cs.path[0],
         user: cs.user,
         password: cs.password,
         timezone: cs.params && cs.params.timezone
@@ -71,7 +71,7 @@ MongoDB connection syntax is 100% compatible with this library, while supporting
 const cs = new ConnectionString('mongodb://...your connection string...');
 
 function get_MongoDB_connection() {
-    cs.setDefaults({ user: 'default-user', password: 'default-password', /* etc...*/ });
+    cs.setDefaults({ user: 'def-user', password: 'def-password', /* etc...*/ });
     return cs.toString();
 }
 ```
@@ -88,7 +88,7 @@ Latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports con
 const cs = new ConnectionString('mssql://...your connection string...');
 
 function get_MSSQL_connection() {
-    cs.setDefaults({ user: 'default-user', password: 'default-password', /* etc...*/ });
+    cs.setDefaults({ user: 'def-user', password: 'def-password', /* etc...*/ });
     return cs.toString();
 }
 ```
