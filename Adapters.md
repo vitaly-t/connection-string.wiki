@@ -13,7 +13,7 @@ For [node-postgres] connection:
 ```js
 const cs = new ConnectionString('postgres://...your connection string...');
 
-function get_NodePostgres_connection() {
+function get_PostgreSQL_connection() {
     return {
         host: cs.hosts && cs.hosts[0].name,
         port: cs.hosts && cs.hosts[0].port,
@@ -70,7 +70,7 @@ MongoDB connection syntax is 100% compatible with this library, while supporting
 ```js
 const cs = new ConnectionString('mongodb://...your connection string...');
 
-function get_mongoDB_connection() {
+function get_MongoDB_connection() {
     cs.setDefaults({ user: 'default-user', password: 'default-password', /* etc...*/ });
     return cs.toString();
 }
