@@ -8,7 +8,7 @@ Here's a list of simplified adapters, for the most popular drivers, converting a
 <summary>PostgreSQL</summary>
 <br/>
 
-The adapter below is for the [node-postgres] driver's connection:
+For [node-postgres] connection:
 
 ```js
 const cs = new ConnectionString('postgres://...your connection string...');
@@ -36,6 +36,8 @@ For more details see [node-postgres connection options](https://node-postgres.co
 <details>
 <summary>MySQL</summary>
 <br/>
+
+For [mysql] connection:
 
 ```js
 const cs = new ConnectionString('mysql://...your connection string...');
@@ -98,3 +100,4 @@ Alternatively, you can create a connection config object, which is also supporte
 </details>
 
 [node-postgres]:https://github.com/brianc/node-postgres
+[mysql]:https://github.com/mysqljs/mysql
