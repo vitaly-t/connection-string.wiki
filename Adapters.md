@@ -8,6 +8,8 @@ Here's a list of simplified adapters, for the most popular drivers, converting a
 <summary>PostgreSQL</summary>
 <br/>
 
+The adapter below is for the [node-postgres] driver's connection:
+
 ```js
 const cs = new ConnectionString('postgres://...your connection string...');
 
@@ -94,3 +96,5 @@ function get_MSSQL_connection() {
 Alternatively, you can create a connection config object, which is also supported by the driver.
 
 </details>
+
+[node-postgres]:https://github.com/brianc/node-postgres
