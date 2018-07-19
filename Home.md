@@ -71,11 +71,11 @@ starts with `:` and ends with `@`
 parse(':pass123@'); //=> {password: 'pass123'}
 ```
 
-#### segments only
+#### path only
 
 starts with `/`
 ```js
-parse('/segment1/segment2'); //=> {segments: ['segment1', 'segment2']}
+parse('/one/two'); //=> {path: ['one', 'two']}
 ```
 
 #### parameters only
@@ -91,13 +91,13 @@ parse('?param1=value1&param2=value2');
 }*/
 ```
 
-#### protocol + segments
+#### protocol + path
 
 ```js
-parse('abc:///segment1/segment2');
+parse('abc:///one/two');
 /* => {
     protocol: 'abc',
-    segments: ['segment1', 'segment2']
+    path: ['one', 'two']
 }*/
 ```
 
@@ -127,13 +127,13 @@ parse('name@?param1=one&param2=two');
 }*/
 ```
 
-#### user + segments
+#### user + path
 
 ```js
 parse('name@/first/second');
 /* => {
     user: 'name',
-    segments: ['first', 'second']
+    path: ['first', 'second']
     }
 }*/
 ```
