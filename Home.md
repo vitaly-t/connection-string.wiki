@@ -57,6 +57,16 @@ parse(':12345');
 }*/
 ```
 
+#### password + port
+
+```js
+parse(':pass@:12345');
+/* => {
+    password: 'pass',
+    hosts: [{port: 12345}]
+}*/
+```
+
 #### user only
 
 ends with `@`
