@@ -15,8 +15,8 @@ const cs = new ConnectionString('postgres://...your connection string...');
 
 function get_PostgreSQL_connection() {
     return {
-        host: cs.hosts && cs.hosts[0].name,
-        port: cs.hosts && cs.hosts[0].port,
+        host: cs.hostname,
+        port: cs.port,
         database: cs.path && cs.path[0],
         user: cs.user,
         password: cs.password,
@@ -44,8 +44,8 @@ const cs = new ConnectionString('mysql://...your connection string...');
 
 function get_MySQL_connection() {
     return {
-        host: cs.hosts && cs.hosts[0].name,
-        port: cs.hosts && cs.hosts[0].port,
+        host: cs.hostname,
+        port: cs.port,
         database: cs.path && cs.path[0],
         user: cs.user,
         password: cs.password,
