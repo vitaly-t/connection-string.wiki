@@ -18,6 +18,7 @@ ends with `://`
 ```js
 parse('abc://'); //=> {protocol: 'abc'}
 parse('my%20protocol://'); //=> {protocol: 'my protocol'}
+parse('one:two://'); //=> {protocol: 'one:two'}
 ```
 
 #### protocol + hostname + port
