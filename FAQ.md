@@ -19,7 +19,7 @@ const encodedPassword = cs.password ? encodeURIComponent(cs.password) : '';
 
 **Q:** Can I pass in a complex object as a URL parameter?
 
-**A:** Yes, you can. Before encoding a parameter value, the parser checks if it is a string, and if not - applies `JSON.stringify` to it. To pass in a complex object as a URL parameter, apply `JSON.stringify` first, and then `encodeURIComponent`. And once this library parses and decodes it, apply `JSON.parse` to the value. See the example below:
+**A:** Yes, you can. Before encoding a parameter value, the parser checks if it is a string, and if not - applies `JSON.stringify` to it. To pass in a complex object as a URL parameter, you would need to use `JSON.stringify` first, and then `encodeURIComponent`. And once this library parses and decodes it, apply `JSON.parse` to the value. Alternatively, you can use the library to generate the correct URL for you, like in the example below.
 
 ```js
 const parse = require('connection-string');
