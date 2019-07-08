@@ -1,18 +1,6 @@
-**Q:** I only want to use the full host name, and only for single-host connection strings. Is there a way to simplify such usage scenario?
+**Q:** Is there a simpler way to use just the first host name + port?
 
-**A:** You can, for example, extend type `ConnectionString` with a dynamic property, like this:
-
-```js
-const ConnectionString = require('connection-string');
-
-Object.defineProperty(ConnectionString.prototype, 'firstHost', {
-    get: function () {
-        return this.hosts && this.hosts[0].toString();
-    }
-});
-```
-
-Now you can access property `firstHost` for any object of type `ConnectionString` that you create, which will give you the full first host name, or `undefined`, if there were no hosts specified.
+**A:** The library supports `hostname` + `port` just for that. See [Virtual Properties].
 
 ---
 
@@ -26,3 +14,5 @@ const cs = new ConnectionString(/* your connection string here */);
 const encodedUser = cs.user ? encodeURIComponent(cs.user) : '';
 const encodedPassword = cs.password ? encodeURIComponent(cs.password) : '';
 ```
+
+[Virtual Properties]:https://github.com/vitaly-t/connection-string#virtual-properties
