@@ -1,4 +1,4 @@
-**Q:** Is there a simpler way to use just the first host name + port?
+**Q:** Is there a simpler way to access the first host name + port?
 
 **A:** The library supports `hostname` + `port` just for that. See [Virtual Properties].
 
