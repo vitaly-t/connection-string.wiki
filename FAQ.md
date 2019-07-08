@@ -17,9 +17,9 @@ const encodedPassword = cs.password ? encodeURIComponent(cs.password) : '';
 
 ---
 
-**Q:** Can I pass in a complex object as a URL parameter?
+**Q:** Can I pass in a complex type as a URL parameter?
 
-**A:** Yes, you can pass in anything, but after parsing such value will be just a string, so you need to apply `JSON.parse` to it, as shown in the example below.
+**A:** Yes, you can pass in anything, but after parsing such value will be a string, so you need to apply `JSON.parse` to it, as shown in the example below.
 
 ```js
 const parse = require('connection-string');
