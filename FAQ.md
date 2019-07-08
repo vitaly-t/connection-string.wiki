@@ -1,6 +1,6 @@
 **Q:** Is there a simpler way to access the first host name + port?
 
-**A:** The library supports `hostname` + `port` just for that. See [Virtual Properties].
+**A:** The library supports `hostname` + `port` for that. See [Virtual Properties].
 
 ---
 
