@@ -23,20 +23,20 @@ const encodedPassword = cs.password ? encodeURIComponent(cs.password) : '';
 ```js
 const parse = require('connection-string');
 
-const cs = parse('test://', {
+const cs_in = parse('test://', {
     params: {
         // passing in a complex value as default:
-        value: [123, true, 'hello world', {hey: 'there'}]
+        value: [123, true, 'hello', {hi: 'there'}]
     }
 });
 
-console.log(cs.toString());
-//=> test://?value=%5B123%2Ctrue%2C%22hello%20world%22%2C%7B%22hey%22%3A%22there%22%7D%5D
+console.log(cs_in.toString());
+//=> test://?value=%5B123%2Ctrue%2C%22hello%22%2C%7B%22hi%22%3A%22there%22%7D%5D
 
 // Now the reverse operation:
-const cs1 = parse('test://?value=%5B123%2Ctrue%2C%22hello%20world%22%2C%7B%22hey%22%3A%22there%22%7D%5D');
+const cs_out = parse('test://?value=%5B123%2Ctrue%2C%22hello%22%2C%7B%22hi%22%3A%22there%22%7D%5D');
 
-console.log(JSON.parse(cs1.params.value));
+console.log(JSON.parse(cs_out.params.value));
 //=> [123, true, 'hello world', {hey: 'there'}]
 ```
 
