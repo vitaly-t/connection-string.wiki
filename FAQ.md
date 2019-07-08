@@ -15,7 +15,7 @@ const encodedUser = cs.user ? encodeURIComponent(cs.user) : '';
 const encodedPassword = cs.password ? encodeURIComponent(cs.password) : '';
 ```
 
-Alternatively, you can double-encode those, and then no extra work needed.
+Alternatively, you can double-encode those, and then no extra work is needed.
 
 ---
 
