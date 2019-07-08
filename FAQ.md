@@ -26,7 +26,7 @@ const parse = require('connection-string');
 
 const cs_in = parse('test://', {
     params: {
-        // passing in a complex value as default:
+        // passing in a complex value via defaults:
         value: [123, true, 'hello', {hi: 'there'}]
     }
 });
