@@ -31,13 +31,13 @@ const cs_in = parse('test://', {
     }
 });
 
-console.log(cs_in.toString());
+cs_in.toString();
 //=> test://?value=%5B123%2Ctrue%2C%22hello%22%2C%7B%22hi%22%3A%22there%22%7D%5D
 
 // Now the reverse operation:
 const cs_out = parse('test://?value=%5B123%2Ctrue%2C%22hello%22%2C%7B%22hi%22%3A%22there%22%7D%5D');
 
-console.log(JSON.parse(cs_out.params.value));
+JSON.parse(cs_out.params.value);
 //=> [123, true, 'hello world', {hey: 'there'}]
 ```
 
