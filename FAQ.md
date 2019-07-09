@@ -7,6 +7,16 @@
 
 The library supports `hostname` + `port` for that, as documented within [Virtual Properties].
 
+```js
+// when supporting multiple hosts:
+const host = cs.hosts && cs.hosts[0].name;
+const port = cs.hosts && cs.hosts[0].port;
+
+// when supporting only the first host, the above code can be simplified to this:
+const host = cs.hostname;
+const port = cs.port;
+```
+
 ---
 
 #### How can I specify a Unix-socket host?
