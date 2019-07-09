@@ -4,6 +4,13 @@
 
 ---
 
+**Q:** How can I specify a Unix-socket host?
+
+**A:** Any host name that either ends with `.sock` or contains, `/` after decoding, is recognized as a Unix socket,
+with the host's `type` property set to `socket` after parsing.
+
+---
+
 **Q:** The type of server that I'm using, natively supports URL-encoded `user` and `password`, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
 
 **A:** URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
