@@ -1,5 +1,6 @@
 * [Is there a simpler way to access the first host name + port?](#how-can-i-specify-a-unix-socket-host)
 * [How can I specify a Unix-socket host?](#how-can-i-specify-a-unix-socket-host)
+* [How to access user name + password as URL-encoded?](#how-to-access-user-name--password-as-url-encoded)
 * [Can I pass in a complex type as a URL parameter?](#can-i-pass-in-a-complex-type-as-a-url-parameter)
 
 #### Is there a simpler way to access the first host name + port?
