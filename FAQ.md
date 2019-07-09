@@ -7,7 +7,7 @@
 **Q:** How can I specify a Unix-socket host?
 
 **A:** Any host name that either ends with `.sock` or contains `/`, after decoding, is recognized as a Unix socket,
-with the host's `type` property set to `socket` after parsing.
+with the host's `type` property set to `socket` after parsing. And when using `/`, they must be encoded as `%2F`.
 
 ---
 
