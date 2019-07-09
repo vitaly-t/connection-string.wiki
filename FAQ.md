@@ -9,7 +9,7 @@
 **A:** Any host name that either ends with `.sock` or contains `/`, after decoding, is recognized as a Unix socket,
 with the host's `type` property set to `socket` after parsing.
 
-Note that every symbol `/` in a socket name must be encoded as `%2F`.
+Note that every symbol `/`, in a socket name inside URL, must be encoded as `%2F`.
 
 ---
 
