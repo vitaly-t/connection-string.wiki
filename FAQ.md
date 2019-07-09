@@ -1,21 +1,25 @@
-**Q:** Is there a simpler way to access the first host name + port?
+* [Is there a simpler way to access the first host name + port?]()
+* [How can I specify a Unix-socket host?]()
+* [Can I pass in a complex type as a URL parameter?]()
 
-**A:** The library supports `hostname` + `port` for that. See [Virtual Properties].
+#### Is there a simpler way to access the first host name + port?
+
+The library supports `hostname` + `port` for that. See [Virtual Properties].
 
 ---
 
-**Q:** How can I specify a Unix-socket host?
+#### How can I specify a Unix-socket host?
 
-**A:** Any host name that either ends with `.sock` or contains `/`, after decoding, is recognized as a Unix socket,
+Any host name that either ends with `.sock` or contains `/`, after decoding, is recognized as a Unix socket,
 with the host's `type` property set to `socket` after parsing.
 
 Note that every symbol `/`, in a socket name inside URL, must be encoded as `%2F`.
 
 ---
 
-**Q:** The type of server that I'm using, natively supports URL-encoded `user` and `password`, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
+#### The type of server that I'm using, natively supports URL-encoded `user` and `password`, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
 
-**A:** URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
+URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
 
 ```js
 const cs = new ConnectionString(/* your connection string here */);
@@ -28,7 +32,7 @@ Alternatively, you can double-encode those, and then no extra work is needed.
 
 ---
 
-**Q:** Can I pass in a complex type as a URL parameter?
+#### Can I pass in a complex type as a URL parameter?
 
 **A:** Yes, you can pass in anything, but after parsing such value will be a string, so you need to apply `JSON.parse` to it, as shown in the example below.
 
