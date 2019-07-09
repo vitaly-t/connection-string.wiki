@@ -34,7 +34,7 @@ Alternatively, you can double-encode those, and then no extra work is needed.
 
 #### Can I pass in a complex type as a URL parameter?
 
-**A:** Yes, you can pass in anything, but after parsing such value will be a string, so you need to apply `JSON.parse` to it, as shown in the example below.
+Yes, you can pass in anything, but after parsing such value will be a string, so you need to apply `JSON.parse` to it, as shown in the example below.
 
 ```js
 const parse = require('connection-string');
