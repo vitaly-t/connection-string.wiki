@@ -16,6 +16,13 @@ with the host's `type` property set to `socket` after parsing.
 
 Note that every symbol `/`, in a socket name inside URL, must be encoded as `%2F`.
 
+```js
+// cs - our ConnectionString
+
+// check if the first host is a Unix socket:
+const isSocket = cs.hosts && cs.hosts[0].type === 'socket';
+```
+
 ---
 
 #### How to access user name + password as URL-encoded?
