@@ -17,9 +17,11 @@ Note that every symbol `/`, in a socket name inside URL, must be encoded as `%2F
 
 ---
 
-#### The type of server that I'm using, natively supports URL-encoded `user` and `password`, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
+#### How to access user name + password as URL-encoded?
 
-URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
+**Q:** The type of server that I'm using, natively supports URL-encoded `user` and `password`, so I don't want those decoded, I want them exactly as they are in the connection string. How can I do this?
+
+**A:** URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
 
 ```js
 const cs = new ConnectionString(/* your connection string here */);
