@@ -58,10 +58,10 @@ Alternatively, you can double-encode those, and then no extra work is needed.
 
 Yes, you can pass in anything, but after parsing such value will be a string, so you need to apply `JSON.parse` to it, as shown in the example below.
 
-```js
-const parse = require('connection-string');
+```ts
+const {ConnectionString} = require('connection-string');
 
-const s1 = parse('test://', {
+const s1 = new ConnectionString('test://', {
     params: {
         // passing in a complex value:
         value: [123, true, 'hello', {hi: 'there'}]
@@ -72,7 +72,7 @@ const connection = s1.toString();
 //=> test://?value=%5B123%2Ctrue%2C%22hello%22%2C%7B%22hi%22%3A%22there%22%7D%5D
 
 // the reverse operation:
-const s2 = parse(connection);
+const s2 = new ConnectionString(connection);
 
 JSON.parse(s2.params.value);
 //=> [123, true, 'hello world', {hey: 'there'}]
