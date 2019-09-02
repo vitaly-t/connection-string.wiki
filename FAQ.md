@@ -75,7 +75,7 @@ const connection = s1.toString();
 const s2 = new ConnectionString(connection);
 
 JSON.parse(s2.params.value);
-//=> [123, true, 'hello', {hey: 'there'}]
+//=> [123, true, 'hello', {hi: 'there'}]
 ```
 
 [Virtual Properties]:https://github.com/vitaly-t/connection-string#virtual-properties
