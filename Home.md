@@ -10,7 +10,13 @@ See also: [Frequently Asked Questions](https://github.com/vitaly-t/connection-st
 
 The `connection-string` protocol is ultimately flexible, and allows __everything__ to be optional.
 
-See from examples below how various parameters can be passed in, while skipping others.
+See from examples below how various parameters can be passed in, while skipping others. For simplicity,
+we use a shorter syntax:
+
+```js
+const {ConnectionString} = require('connection-string');
+const parse = cn => new ConnectionString(cn);
+```
 
 #### protocol only
 
