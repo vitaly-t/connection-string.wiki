@@ -10,18 +10,18 @@ Here's a list of simplified adapters, for the most popular drivers, converting a
 
 For [node-postgres] connection:
 
-```js
+```ts
 const cs = new ConnectionString('postgres://...your connection string...');
 
 function get_PostgreSQL_connection() {
     return {
         host: cs.hostname,
         port: cs.port,
-        database: cs.path && cs.path[0],
+        database: cs.path?.[0],
         user: cs.user,
         password: cs.password,
         ssl: (cs.params && 'ssl' in cs.params) ? Boolean(cs.params.ssl) : undefined,
-        application_name: cs.params && cs.params.application_name
+        application_name: cs.params?.application_name
 
         /* etc, many other URL parameters that are supported */
 
@@ -46,10 +46,10 @@ function get_MySQL_connection() {
     return {
         host: cs.hostname,
         port: cs.port,
-        database: cs.path && cs.path[0],
+        database: cs.path?.[0],
         user: cs.user,
         password: cs.password,
-        timezone: cs.params && cs.params.timezone
+        timezone: cs.params?.timezone
 
         /* etc, many other URL parameters that are supported */
 
