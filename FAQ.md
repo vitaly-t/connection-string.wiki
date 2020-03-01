@@ -7,10 +7,10 @@
 
 The library supports `hostname` + `port` for that, as documented within [Virtual Properties].
 
-```js
+```ts
 // when supporting multiple hosts:
-const host = cs.hosts && cs.hosts[0].name;
-const port = cs.hosts && cs.hosts[0].port;
+const host = cs.hosts?.[0].name;
+const port = cs.hosts?.[0].port;
 
 // when supporting only the first host, the above code can be simplified to this:
 const host = cs.hostname;
@@ -26,13 +26,13 @@ with the host's `type` property set to `socket` after parsing.
 
 Note that in a socket name inside URL, every symbol `/` must be encoded as `%2F`.
 
-```js
+```ts
 // cs - our ConnectionString
 
 // check if the first host is a Unix socket:
-const isSocket = cs.hosts && cs.hosts[0].type === HostType.socket;
+const isSocket = cs.hosts?.[0].type === HostType.socket;
 // which is the same as:
-const isSocket = cs.hosts && cs.hosts[0].type === 'socket';
+const isSocket = cs.hosts?.[0].type === 'socket';
 ```
 
 ---
@@ -43,7 +43,7 @@ const isSocket = cs.hosts && cs.hosts[0].type === 'socket';
 
 **A:** URL encoding/decoding is a symmetric operation, i.e. you can simply re-encode those parameters when needed, using the global `encodeURIComponent` function:
 
-```js
+```ts
 const cs = new ConnectionString(/* your connection string here */);
 
 const encodedUser = cs.user ? encodeURIComponent(cs.user) : '';
@@ -59,7 +59,7 @@ Alternatively, you can double-encode those, and then no extra work is needed.
 Yes, you can pass in anything, but after parsing such value will be a string, so you need to apply `JSON.parse` to it, as shown in the example below.
 
 ```ts
-const {ConnectionString} = require('connection-string');
+import {ConnectionString} from 'connection-string';
 
 const s1 = new ConnectionString('test://', {
     params: {
