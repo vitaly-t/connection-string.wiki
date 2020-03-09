@@ -37,7 +37,7 @@ function get_PostgreSQL_connection() {
 
 For [mysql] connection:
 
-```js
+```ts
 const cs = new ConnectionString('mysql://...your connection string...');
 
 function get_MySQL_connection() {
@@ -65,7 +65,7 @@ For more details see [MySQL connection options](https://github.com/mysqljs/mysql
 
 MongoDB connection syntax is fully compatible with this library, while supporting strings only. But you can still use this library for injecting default values, and to access the connection parameters.
 
-```js
+```ts
 const cs = new ConnectionString('mongodb://...your connection string...');
 
 function get_MongoDB_connection() {
@@ -84,7 +84,7 @@ function get_MongoDB_connection() {
 
 The latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports connection strings that are fully compatible with this library, but you can still use it for injecting default values in an easy way, and to be able to access connection parameters from the string independently.
 
-```js
+```ts
 const cs = new ConnectionString('mssql://...your connection string...');
 
 function get_MSSQL_connection() {
@@ -102,4 +102,3 @@ Alternatively, you can create a connection config object, which is also supporte
 [node-postgres]:https://github.com/brianc/node-postgres
 [mysql]:https://github.com/mysqljs/mysql
 [pg-promise]:https://github.com/vitaly-t/pg-promise
-
