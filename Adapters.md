@@ -84,7 +84,7 @@ function get_MongoDB_connection() {
 <summary>MS-SQL</summary>
 <br/>
 
-Latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports connection strings that are 100% compatible with this library, but you can still use it for injecting default values in an easy way, and to be able to access connection parameters from the string independently.
+The latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports connection strings that are fully compatible with this library, but you can still use it for injecting default values in an easy way, and to be able to access connection parameters from the string independently.
 
 ```js
 const cs = new ConnectionString('mssql://...your connection string...');
