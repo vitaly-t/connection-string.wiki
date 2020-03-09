@@ -12,7 +12,7 @@ The library supports `hostname` + `port` for that, as documented within [Virtual
 const host = cs.hosts?.[0].name;
 const port = cs.hosts?.[0].port;
 
-// when supporting only the first host, the above code can be simplified to this:
+// when supporting only one host, the above code can be simplified to this:
 const host = cs.hostname;
 const port = cs.port;
 ```
