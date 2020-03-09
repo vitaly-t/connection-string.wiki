@@ -8,7 +8,7 @@ Here're some examples of adapters, for the most popular drivers, converting a co
 <summary>PostgreSQL</summary>
 <br/>
 
-For [node-postgres] connection:
+For [node-postgres] or [pg-promise] connection:
 
 ```ts
 const cs = new ConnectionString('postgres://...your connection string...');
@@ -103,3 +103,5 @@ Alternatively, you can create a connection config object, which is also supporte
 
 [node-postgres]:https://github.com/brianc/node-postgres
 [mysql]:https://github.com/mysqljs/mysql
+[pg-promise]:https://github.com/vitaly-t/pg-promise
+
