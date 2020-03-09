@@ -4,7 +4,10 @@ The URL spec extends on [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), by add
 * Supports Unicode symbols and sub-protocols within the `protocol` section
 * Fully optional syntax, allows any section of the URL on its own
 
-See also: [Frequently Asked Questions](https://github.com/vitaly-t/connection-string/wiki/FAQ).
+See also:
+
+* [Frequently Asked Questions](https://github.com/vitaly-t/connection-string/wiki/FAQ).
+* [Database Adapters](https://github.com/vitaly-t/connection-string/wiki/Adapters).
 
 ## optional format
 
