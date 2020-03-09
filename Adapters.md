@@ -63,7 +63,8 @@ For more details see [MySQL connection options](https://github.com/mysqljs/mysql
 <summary>MongoDB</summary>
 <br/>
 
-MongoDB connection syntax is fully compatible with this library, while supporting strings only. But you can still use this library for injecting default values, and to access the connection parameters.
+MongoDB connection syntax is compatible with this library, while supporting string parameters only.
+But you can still use this library for injecting default values, and to access the connection parameters.
 
 ```ts
 const cs = new ConnectionString('mongodb://...your connection string...');
