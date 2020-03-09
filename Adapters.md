@@ -2,7 +2,7 @@ This library can easily replace any custom implementation that's in use by many 
 
 Ideally, those drivers should use this library internally, and provide their own specifics alongside. And while this may not be readily available, applications that use those drivers can still benefit from using `connection-string` internally.
 
-Here's a list of examples / simplified adapters, for the most popular drivers, converting a connection string into a proprietary connection object supported by the driver.
+Here're some examples of adapters, for the most popular drivers, converting a connection string into a proprietary connection string or object, as supported by the driver.
 
 <details>
 <summary>PostgreSQL</summary>
@@ -51,7 +51,7 @@ function get_MySQL_connection() {
         password: cs.password,
         timezone: cs.params?.timezone
 
-        /* etc, many other URL parameters that are supported */
+        /* etc, other parameters supported by the driver */
 
     };
 }
