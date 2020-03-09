@@ -13,8 +13,8 @@ const host = cs.hosts?.[0].name;
 const port = cs.hosts?.[0].port;
 
 // when supporting only one host, the above code can be simplified to this:
-const host = cs.hostname;
-const port = cs.port;
+const host = cs.hostname; // = cs.hosts?.[0].name;
+const port = cs.port; // = cs.hosts?.[0].port;
 ```
 
 ---
