@@ -29,6 +29,8 @@ function get_PostgreSQL_connection() {
 }
 ```
 
+For more details see [node-postgres connection options]().
+
 </details>
 
 <details>
