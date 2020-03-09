@@ -72,7 +72,9 @@ function get_MongoDB_connection() {
     // we can set defaults for the missing parameters here:
     cs.setDefaults({ user: 'def-user', password: 'def-password', /* etc...*/ });
 
-    return cs.toString();
+    // MongoDB supports unusual "mongodb+srv" syntax for the protocol, rather than
+    // the standard "mongodb:srv", so we use "+" for all spaces, for compatibility:
+    return cs.toString({plusForSpace: true});
 }
 ```
 
