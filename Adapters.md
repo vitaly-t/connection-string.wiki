@@ -71,7 +71,7 @@ MongoDB connection syntax is fully compatible with this library, while supportin
 const cs = new ConnectionString('mongodb://...your connection string...');
 
 function get_MongoDB_connection() {
-    // we can set missing parameters with defaults here:
+    // we can set defaults for the missing parameters here:
     cs.setDefaults({ user: 'def-user', password: 'def-password', /* etc...*/ });
 
     return cs.toString();
@@ -90,7 +90,7 @@ The latest [node-mssql](https://github.com/tediousjs/node-mssql) driver supports
 const cs = new ConnectionString('mssql://...your connection string...');
 
 function get_MSSQL_connection() {
-    // we can set missing parameters with defaults here:
+    // we can set defaults for the missing parameters here:
     cs.setDefaults({ user: 'def-user', password: 'def-password', /* etc...*/ });
 
     return cs.toString();
