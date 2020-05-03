@@ -25,7 +25,7 @@ const type = cs.type; // = cs.hosts?.[0].type;
 #### How to pass in a file path in URL directly?
 
 If your protocol allows an alternative syntax of a file path, in addition to regular connection details,
-the recommended approach is to extend your protocol name with `:file`, and then use the `path` section
+the recommended approach is to extend your protocol name with optional `:file`, and then use the `path` section
 of the URL for the file path:
 
 ```ts
