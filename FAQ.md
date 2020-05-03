@@ -31,9 +31,9 @@ and then use the `path` section of the URL for the file path:
 ```ts
 const cs = new ConnectionString('protocol:file:///some/file/path/file-name.txt');
 
-const isFile = cs.protocol?.split(':')[1] === 'file';
+const [protocol, ext] = cs.protocol?.split(':') ?? []; // split protocol from its extension
 
-if(isFile) {
+if(ext === 'file') {
     console.log(cs.path?.join('/'));
     //=> some/file/path/file-name.txt
 }
