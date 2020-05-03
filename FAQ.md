@@ -25,8 +25,8 @@ const type = cs.type; // = cs.hosts?.[0].type;
 #### How to use a file path in URL directly?
 
 If your protocol allows an alternative syntax of a file path, in addition to regular connection details,
-the recommended approach is to make the distinction by extending the protocol name with optional `:file`,
-and then use the `path` section of the URL for the file path:
+the recommended approach is to make the distinction by extending the protocol name with an optional
+extension, like `:file`, and then use the `path` section of the URL for the file path:
 
 ```ts
 const cs = new ConnectionString('protocol:file:///some/file/path/file-name.txt');
