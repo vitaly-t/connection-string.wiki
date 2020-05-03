@@ -1,5 +1,5 @@
 * [Is there a simpler way to access the first host name + port?](#is-there-a-simpler-way-to-access-the-first-host-name--port)
-* [How to pass in a file path in URL directly?](#how-to-pass-in-a-file-path-in-url-directly)
+* [How to use a file path in URL directly?](#how-to-use-a-file-path-in-url-directly)
 * [How can I specify a Unix-socket host?](#how-can-i-specify-a-unix-socket-host)
 * [How to access user name + password as URL-encoded?](#how-to-access-user-name--password-as-url-encoded)
 * [Can I pass in a complex type as a URL parameter?](#can-i-pass-in-a-complex-type-as-a-url-parameter)
@@ -22,7 +22,7 @@ const type = cs.type; // = cs.hosts?.[0].type;
 
 ---
 
-#### How to pass in a file path in URL directly?
+#### How to use a file path in URL directly?
 
 If your protocol allows an alternative syntax of a file path, in addition to regular connection details,
 the recommended approach is to extend your protocol name with optional `:file`, and then use the `path` section
