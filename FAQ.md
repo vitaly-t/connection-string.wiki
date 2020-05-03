@@ -6,7 +6,7 @@
 
 #### Is there a simpler way to access the first host name + port?
 
-The library supports `hostname` + `port` for that, as documented within [Virtual Properties].
+The library supports `hostname`, `port` + `type` for that, as documented within [Virtual Properties].
 
 ```ts
 // when supporting multiple hosts:
