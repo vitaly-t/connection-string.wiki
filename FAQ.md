@@ -11,10 +11,37 @@ The library supports `hostname` + `port` for that, as documented within [Virtual
 // when supporting multiple hosts:
 const host = cs.hosts?.[0].name;
 const port = cs.hosts?.[0].port;
+const type = cs.hosts?.[0].type;
 
 // when supporting only one host, the above code can be simplified to this:
 const host = cs.hostname; // = cs.hosts?.[0].name;
 const port = cs.port; // = cs.hosts?.[0].port;
+const type = cs.type; // = cs.hosts?.[0].type;
+```
+
+---
+
+#### How to pass in a file path as URL?
+
+If your protocol allows an alternative syntax of a file path, in addition to regular connection details,
+the recommended approach is to extend your protocol name with `:file`, and then use the `path` section
+of the URL for the file path:
+
+```ts
+const cs = new ConnectionString('protocol:file:///some/file/path/file-name.txt');
+
+const isFile = cs.protocol?.split(':')[1] === 'file';
+
+if(isFile) {
+    console.log(cs.path.join('/'));
+    //=> some/file/path/file-name.txt
+}
+```
+
+And it will work just as file for relative paths also:
+
+```ts
+const cs = new ConnectionString('protocol:file:///../..some/file/path/file-name.txt');
 ```
 
 ---
