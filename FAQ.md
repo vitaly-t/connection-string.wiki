@@ -34,7 +34,7 @@ const cs = new ConnectionString('protocol:file:///some/file/path/file-name.txt')
 const isFile = cs.protocol?.split(':')[1] === 'file';
 
 if(isFile) {
-    console.log(cs.path.join('/'));
+    console.log(cs.path?.join('/'));
     //=> some/file/path/file-name.txt
 }
 ```
