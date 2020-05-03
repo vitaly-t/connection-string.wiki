@@ -107,7 +107,7 @@ const connection = s1.toString();
 // the reverse operation:
 const s2 = new ConnectionString(connection);
 
-JSON.parse(s2.params.value);
+JSON.parse(s2.params?.value);
 //=> [123, true, 'hello', {hi: 'there'}]
 ```
 
