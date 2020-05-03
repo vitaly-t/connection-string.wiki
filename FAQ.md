@@ -26,7 +26,7 @@ const type = cs.type; // = cs.hosts?.[0].type;
 
 If your protocol allows an alternative syntax of a file path, in place of regular connection details,
 the recommended approach is to make the distinction via an optional extension (sub-protocol), like `:file`,
-and then use the `path` section of the URL for the file path:
+for example, and then use the `path` section of the URL for the file path:
 
 ```ts
 const cs = new ConnectionString('protocol:file:///some/file/path/file-name.txt');
