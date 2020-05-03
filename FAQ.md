@@ -39,10 +39,13 @@ if(isFile) {
 }
 ```
 
-And it will work just as file for relative paths also:
+And it will work just as fine for a relative path also:
 
 ```ts
 const cs = new ConnectionString('protocol:file:///../..some/file/path/file-name.txt');
+
+console.log(cs.path?.join('/'));
+//=> ../..some/file/path/file-name.txt
 ```
 
 ---
