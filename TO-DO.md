@@ -6,18 +6,6 @@ Some notes for myself
 * To output virtual properties at the end:
 
 ```ts
-class VirtualProperties {
-    hostname?: string;
-    port?: number;
-    type?: string;
-
-    constructor(cs: ConnectionString) {
-        this.hostname = cs.hostname;
-        this.port = cs.port;
-        this.type = cs.type;
-    }
-}
-
 (function () {
     // hiding prototype members, to keep the type signature clean:
     ['setDefaults', 'toString', 'hostname', 'port', 'type'].forEach(prop => {
@@ -33,10 +21,15 @@ class VirtualProperties {
                 return this;
             }
             inspecting = true;
-            const res1 = inspect(this, {colors: true});
-            const res2 = inspect(new VirtualProperties(this), {colors: true});
+            const src = inspect(this, {colors: true});
+            const vp = inspect({
+                    hostname: this.hostname,
+                    port: this.port,
+                    type: this.type
+                },
+                {colors: true});
             inspecting = false;
-            return `${res1}${EOL}${res2}`;
+            return `${src}${EOL}Virtual Properties: ${vp}`;
         }
     });
 })();
