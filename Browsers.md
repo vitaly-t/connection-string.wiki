@@ -20,9 +20,9 @@ Now any HTML file that includes `cs.js` will be able to access all types via `cs
     <script src="./cs.js"></script>
 </head>
 <body>
-  <script>
-    console.log('Test:', new cs.ConnectionString('test://localhost:123'));
-  </script>
+    <script>
+        console.log('Test:', new cs.ConnectionString('test://localhost:123'));
+    </script>
 </body>
 </html>
 ```
