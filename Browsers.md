@@ -28,5 +28,8 @@ Now any HTML file that includes `cs.js` will be able to access all types via `cs
 </html>
 ```
 
+P.S. You will also want to [uglify] production version of the `cs.js` file.
+
 [main page]:https://github.com/vitaly-t/connection-string#usage
 [Browserify]:http://browserify.org/
+[uglify]:https://github.com/mishoo/UglifyJS
