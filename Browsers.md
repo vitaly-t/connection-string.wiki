@@ -21,7 +21,7 @@ Now any HTML file that includes `cs.js` will be able to access all types via `cs
 </head>
 <body>
     <script>
-        console.log('Test:', new cs.ConnectionString('test://localhost:123'));
+        console.log(new cs.ConnectionString('test://localhost:123'));
     </script>
 </body>
 </html>
