@@ -8,7 +8,7 @@ Example below will generate a single JavaScript file with the complete `connecti
 2. Install [Browserify], by running `npm i browserify`
 3. Install `connnection-string`, by running `npm i connection-string`
 4. Make folder `node_modules/browserify/bin` current
-5. Run `node cmd.js ../../connection-string/dist/index.js -o cs.js -s cs
+5. Run `node cmd.js ../../connection-string/dist/index.js -o cs.js -s cs`
 6. Copy generated `cs.js` file into your project
 
 
