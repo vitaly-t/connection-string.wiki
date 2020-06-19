@@ -2,7 +2,7 @@ As explained on the [main page], the easiest way to use this library from a brow
 
 If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as explained in the example below.
 
-Example below will generate a single JavaScript file, with the complete `connection-string` library, which then can be included directly into any HTML page, with all types available from the `cs` namespace.
+Example below will generate a single JavaScript file, with the complete `connection-string` library, which then can be included directly into any HTML page, with all types available from `cs` namespace.
 
 1. Create a `generate` folder somewhere, and make it current.
 2. Install [Browserify], by running `npm i browserify`
