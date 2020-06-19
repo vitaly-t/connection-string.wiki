@@ -1,0 +1,8 @@
+As explained on the [main page], the easiest is to use this library from within a browser is via TypeScript, so you can bundle it any way you want. And that is why this library does not ship with the browser file, to avoid bloating.
+
+If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as shown in the example below.
+
+Example below will generate a single JavaScript file with complete `connection-string` library, which then can be included directly into any HTML page, with all types available from the `cs` namespace.
+
+
+[main page]:https://github.com/vitaly-t/connection-string#usage
