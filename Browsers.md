@@ -1,8 +1,8 @@
-As explained on the [main page], the easiest is to use this library from within a browser is via TypeScript, so you can bundle it any way you want. And that is why this library does not ship with the browser file, to avoid bloating.
+As explained on the [main page], the easiest way to use this library from a browser is via TypeScript, so you can bundle it any way you want. And that's why this library doesn't ship with the browser file, to avoid bloating.
 
-If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as shown in the example below.
+If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as explained in the example below.
 
-Example below will generate a single JavaScript file with the complete `connection-string` library, which then can be included directly into any HTML page, with all types available from the `cs` namespace.
+Example below will generate a single JavaScript file, with the complete `connection-string` library, which then can be included directly into any HTML page, with all types available from the `cs` namespace.
 
 1. Create a `generate` folder somewhere, and make it current.
 2. Install [Browserify], by running `npm i browserify`
@@ -22,6 +22,7 @@ Now any HTML file that includes `cs.js` will be able to access all types via `cs
 <body>
     <script>
         console.log(new cs.ConnectionString('test://localhost:123'));
+        // You also have access to cs.HostType
     </script>
 </body>
 </html>
