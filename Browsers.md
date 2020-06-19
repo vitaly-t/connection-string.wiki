@@ -11,7 +11,21 @@ Example below will generate a single JavaScript file with the complete `connecti
 5. Run `node cmd.js ../../connection-string/dist/index.js -o cs.js -s cs`
 6. Copy generated `cs.js` file into your project
 
+Now any HTML file that includes `cs.js` will be able to access all types via `cs` namespace:
 
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="./cs.js"></script>
+</head>
+<body>
+  <script>
+    console.log('Test:', new cs.ConnectionString('test://localhost:123'));
+  </script>
+</body>
+</html>
+```
 
 [main page]:https://github.com/vitaly-t/connection-string#usage
 [Browserify]:http://browserify.org/
