@@ -20,7 +20,7 @@ function get_PostgreSQL_connection() {
         database: cs.path?.[0],
         user: cs.user,
         password: cs.password,
-        ssl: (cs.params && 'ssl' in cs.params) ? Boolean(cs.params.ssl) : undefined,
+        ssl: cs.params?.ssl ? Boolean(cs.params.ssl) : undefined,
         application_name: cs.params?.application_name
 
         /* etc, other parameters supported by the driver */
