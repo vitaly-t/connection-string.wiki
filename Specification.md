@@ -2,4 +2,5 @@ This library was initially inspired by the [MongoDB Connection String](https://g
 
 MongoDB deviations from the spec:
 
-* It allows use of `+` in the host name, in the form of `mongodb+srv://`, while the official spec stipulates that every `+` in the URI must be treated the same as `%20`, i.e. space symbol.
+* It allows use of `+` in the host name, in the form of `mongodb+srv://`, while the official spec stipulates that every `+` in the URI must be treated the same as `%20`, i.e. space symbol. Therefore, if you pass `mongodb+srv://` into this library, you will get `protocol: 'mongodb srv'`, which you would have to fix with `protocol.replace(/\s/g, '+')`.
+
