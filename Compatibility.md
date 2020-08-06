@@ -23,5 +23,7 @@ And if you want just schema + database name, it would be `something:///db-name`,
 }
 ```
 
+See more [short-hand syntax examples](https://github.com/vitaly-t/connection-string/wiki#optional-format).
+
 [Official URI Spec]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
 [MongoDB Connection String]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
