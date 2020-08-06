@@ -23,6 +23,8 @@ And if you want just schema + database name, it would be `something:///db-name`,
 }
 ```
 
+It is easy to understand why, if you consider a simple string of `something:123`, which is always a short form for host + port.
+
 See more [short-hand syntax examples](https://github.com/vitaly-t/connection-string/wiki#optional-format).
 
 [Official URI Spec]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
