@@ -29,8 +29,6 @@ function get_PostgreSQL_connection() {
 }
 ```
 
-See also [Compatibility](https://github.com/vitaly-t/connection-string/wiki/Compatibility).
-
 </details>
 
 <details>
@@ -80,6 +78,8 @@ function get_MongoDB_connection() {
     return cs.toString({plusForSpace: true});
 }
 ```
+
+See also [Compatibility](https://github.com/vitaly-t/connection-string/wiki/Compatibility).
 
 </details>
 
