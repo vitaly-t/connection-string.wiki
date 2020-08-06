@@ -16,7 +16,7 @@ In order to specify just the database name in the short form, it has to be `/som
 
 And if you want just schema + database name, it would be `something:///db-name`, which will produce:
 
-```json
+```js
 {
     protocol: "something",
     path: ["db-name"]
