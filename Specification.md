@@ -8,12 +8,11 @@ MongoDB allows `+` within the schema/protocol, in the form of `mongodb+srv://`, 
 
 A better support for sub-host details would have been use of `mongodb:srv://` or `mongodb-srv://`, which would follow the official URI spec, and produce consistent result of `'mongodb:srv'` and `'mongodb-srv'` accordingly.
 
-In order to specify just the database name, the short version would have to be `/some-name`, as the database name is always the first element of the URI path segment.
-
 ### Invalid use of a simple string
 
 When abbreviated to just a simple string, like `some-name`, MongoDB assumes it to be the database name. This library, however, correctly handles it as the host name: `hosts: [{name: 'some-name', type: 'domain'}]`, plus `hostname: 'some-name'`.
 
+In order to specify just the database name in the short form, it has to be `/some-name`, as the database name is the first element of the URI path segment.
 
 [Official URI Spec]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
 [MongoDB Connection String]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
