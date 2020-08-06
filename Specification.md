@@ -2,11 +2,11 @@ This library was initially inspired by the [MongoDB Connection String] implement
 
 Compatibility issues in MongoDB spec that contradict the official URI spec:
 
-*** Invalid use of `+` within schema/protocol
+### Invalid use of `+` within schema/protocol
 
 MongoDB allows `+` within the schema/protocol, in the form of `mongodb+srv://`, while the official spec stipulates that every `+` in the URI must be treated the same as `%20`, i.e. space symbol. Therefore, if you pass `mongodb+srv://` into this library, you will get `protocol: 'mongodb srv'`, which you would have to fix with `protocol.replace(/\s/g, '+')`. A better support for sub-host details would have been use of `mongodb:srv://` or `mongodb-srv://`, which would follow the official URI spec, and produce consistent result of `protocol: 'mongodb:srv'` and `protocol: 'mongodb-srv'` accordingly.
 
-*** Invalid use of a simple string
+### Invalid use of a simple string
 
 When abbreviated to just a simple string, like `some-name`, MongoDB assumes it to be just the database name. This library, however, correctly handles it as the host name: `hosts: [{name: 'some-name', type: 'domain'}]`.
 
