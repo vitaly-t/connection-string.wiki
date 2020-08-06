@@ -1,7 +1,9 @@
-This library was initially inspired by the [MongoDB Connection String](https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst) implementation. However that implementation allows some deviations from the [Official URI Spec](https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst), while this library is fully compliant with the spec.
+This library was initially inspired by the [MongoDB Connection String] implementation, but later extended, to allow more flexible optional syntax. However that implementation allows some deviations from the [Official URI Spec], while this library is fully compliant with the spec.
 
-MongoDB deviations from the spec:
+Compatibility issues in MongoDB spec that contradict the official URI spec:
 
-* It allows use of `+` in the host name, in the form of `mongodb+srv://`, while the official spec stipulates that every `+` in the URI must be treated the same as `%20`, i.e. space symbol. Therefore, if you pass `mongodb+srv://` into this library, you will get `protocol: 'mongodb srv'`, which you would have to fix with `protocol.replace(/\s/g, '+')`. A better support for sub-host details would have been use of `mongodb:srv://` or `mongodb-srv://`, which would follow the official URI spec, and produce consistent result of `protocol: 'mongodb:srv'` and `protocol: `mongodb-srv` accordingly.
+* MongoDB connections can use `+` within the schema/protocol, in the form of `mongodb+srv://`, while the official spec stipulates that every `+` in the URI must be treated the same as `%20`, i.e. space symbol. Therefore, if you pass `mongodb+srv://` into this library, you will get `protocol: 'mongodb srv'`, which you would have to fix with `protocol.replace(/\s/g, '+')`. A better support for sub-host details would have been use of `mongodb:srv://` or `mongodb-srv://`, which would follow the official URI spec, and produce consistent result of `protocol: 'mongodb:srv'` and `protocol: `mongodb-srv` accordingly.
 
 
+[Official URI Spec]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
+[MongoDB Connection String]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
