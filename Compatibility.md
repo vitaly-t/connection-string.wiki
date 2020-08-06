@@ -12,7 +12,7 @@ A better support for a sub-schema would have been `mongodb:srv://` or `mongodb-s
 
 When abbreviated to just a simple string, like `some-name`, MongoDB assumes it to be the database name. This library, however, correctly handles it as the host name: `hosts: [{name: 'some-name', type: 'domain'}]`, plus `hostname: 'some-name'`.
 
-In order to specify just the database name in the short form, it has to be `/some-name`, as the database name is the first element of the path segment within connection string. It will produce `path: ['some-name']`.
+In order to specify just the database name in the short form, it has to be `/some-name`, as the database name is the first element of the path segment within connection string. It will produce `{path: ['some-name']}`.
 
 And if you want just schema + database name, it would be `something:///db-name`, which will produce:
 
