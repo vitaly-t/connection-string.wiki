@@ -1,4 +1,4 @@
-This library was initially inspired by the [MongoDB Connection String] implementation, but later extended for a more flexible [optional syntax](https://github.com/vitaly-t/connection-string/wiki#optional-format). However the MongoDB implementation allows some deviations from the [Official URI Spec], while this library is fully compliant with the spec.
+This library was initially inspired by the [MongoDB Connection String] implementation, but later extended for a more flexible [optional syntax](https://github.com/vitaly-t/connection-string/wiki#optional-format). However the MongoDB implementation allows some deviations from the [Official URI Spec], while this library is fully compliant with the spec, as it is a generic-purpose library, and not a narrow-use case.
 
 Below are the known compatibility issues with MongoDB spec that contradict the [Official URI Spec]:
 
