@@ -63,8 +63,8 @@ For more details see [MySQL connection options](https://github.com/mysqljs/mysql
 <summary>MongoDB</summary>
 <br/>
 
-MongoDB connection syntax is mostly compatible with this library (see [Compatibility](See also [Compatibility](https://github.com/vitaly-t/connection-string/wiki/Compatibility).)), while supporting string parameters only.
-But you can still use this library for injecting default values, or to access connection parameters.
+MongoDB connection syntax is mostly compatible with this library (see [Compatibility](https://github.com/vitaly-t/connection-string/wiki/Compatibility)).
+You can also use this library for injecting default values, or to access connection parameters.
 
 ```ts
 const cs = new ConnectionString('mongodb://...your connection string...');
