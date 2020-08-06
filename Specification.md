@@ -12,7 +12,7 @@ A better support for sub-host details would have been use of `mongodb:srv://` or
 
 When abbreviated to just a simple string, like `some-name`, MongoDB assumes it to be the database name. This library, however, correctly handles it as the host name: `hosts: [{name: 'some-name', type: 'domain'}]`, plus `hostname: 'some-name'`.
 
-In order to specify just the database name in the short form, it has to be `/some-name`, as the database name is the first element of the URI path segment.
+In order to specify just the database name in the short form, it has to be `/some-name`, as the database name is the first element of the path segment within connection string.
 
 [Official URI Spec]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
 [MongoDB Connection String]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
