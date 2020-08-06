@@ -18,8 +18,8 @@ And if you want just schema + database name, it would be `something:///db-name`,
 
 ```js
 {
-    protocol: "something",
-    path: ["db-name"]
+    protocol: 'something',
+    path: ['db-name']
 }
 ```
 
