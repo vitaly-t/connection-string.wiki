@@ -10,7 +10,7 @@ A better support for sub-host details would have been use of `mongodb:srv://` or
 
 ### Invalid use of a simple string
 
-When abbreviated to just a simple string, like `some-name`, MongoDB assumes it to be the database name. This library, however, correctly handles it as the host name: `hosts: [{name: 'some-name', type: 'domain'}]` (and `hostname: 'some-name'`).
+When abbreviated to just a simple string, like `some-name`, MongoDB assumes it to be the database name. This library, however, correctly handles it as the host name: `hosts: [{name: 'some-name', type: 'domain'}]`, plus `hostname: 'some-name'`.
 
 
 [Official URI Spec]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
