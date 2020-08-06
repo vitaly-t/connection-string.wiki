@@ -1,6 +1,6 @@
 This library was initially inspired by the [MongoDB Connection String] implementation, but later extended, to allow more flexible optional syntax. However that implementation allows some deviations from the [Official URI Spec], while this library is fully compliant with the spec.
 
-Below are the compatibility issues in MongoDB spec that contradict the official URI spec:
+Below are the compatibility issues in MongoDB spec that contradict the [Official URI Spec]:
 
 ### Invalid use of `+` within schema/protocol
 
