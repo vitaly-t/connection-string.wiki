@@ -4,7 +4,7 @@ Below are the compatibility issues in MongoDB spec that contradict the [Official
 
 ### Invalid use of `+` within schema/protocol
 
-MongoDB allows `+` within the schema/protocol, in the form of `mongodb+srv://`, while the official spec stipulates that every `+` in the URI must be treated the same as `%20`, i.e. space symbol. Therefore, if you pass `mongodb+srv://` into this library, you will correctly get `'mongodb srv'`, which you would have to fix with `replace(/\s/g, '+')`.
+MongoDB allows `+` within the schema/protocol, in the form of `mongodb+srv://`, while the official spec stipulates that every `+` in the URI must be treated the same as `%20`, i.e. space symbol. Therefore, if you pass `mongodb+srv://` into this library, you will correctly get `'mongodb srv'`, which you would have to fix with `replace(/\s/g, '+')`, specifically for MongoDB.
 
 A better support for sub-host details would have been use of `mongodb:srv://` or `mongodb-srv://`, which would follow the official URI spec, and produce consistent result of `'mongodb:srv'` and `'mongodb-srv'` accordingly.
 
