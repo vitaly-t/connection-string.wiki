@@ -14,5 +14,14 @@ When abbreviated to just a simple string, like `some-name`, MongoDB assumes it t
 
 In order to specify just the database name in the short form, it has to be `/some-name`, as the database name is the first element of the path segment within connection string.
 
+And if you want just schema + database name, it would be `something:///db-name`, which will produce:
+
+```json
+{
+    protocol: "something",
+    path: ["db-name"]
+}
+```
+
 [Official URI Spec]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
 [MongoDB Connection String]:https://github.com/mongodb/specifications/blob/master/source/connection-string/connection-string-spec.rst
