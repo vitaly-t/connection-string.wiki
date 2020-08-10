@@ -50,7 +50,8 @@ console.log(cs.path?.join('/'));
 //=> ../..some/file/path/file-name.txt
 ```
 
-Any space in the file path must be encoded either as `%20` or as `+`.
+* Protocol can also contain `+` and `.`, as alternative separators.
+* Any space in the file path must be encoded either as `%20` or as `+`.
 
 ---
 
