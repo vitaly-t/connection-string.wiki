@@ -66,9 +66,14 @@ Note that in a socket name inside URL, every symbol `/` must be encoded as `%2F`
 // cs - our ConnectionString
 
 // check if the first host is a Unix socket:
-const isSocket = cs.hosts?.[0].type === HostType.socket;
-// which is the same as:
-const isSocket = cs.hosts?.[0].type === 'socket';
+const isSocket = cs.type === HostType.socket; // checking type of the first host
+// for any host:
+// const isSocket = cs.hosts?.[0].type === HostType.socket;
+
+// or you can compare it to a string:
+const isSocket = cs.type === 'socket';
+// full syntax:
+// const isSocket = cs.hosts?.[0].type === 'socket';
 ```
 
 ---
