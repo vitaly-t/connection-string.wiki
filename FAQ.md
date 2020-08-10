@@ -44,7 +44,7 @@ if(ext === 'file') {
 And it will work the same for a relative path:
 
 ```ts
-const cs = new ConnectionString('protocol:file:///../..some/file/path/file-name.txt');
+const cs = new ConnectionString('protocol-file:///../..some/file/path/file-name.txt');
 
 console.log(cs.path?.join('/'));
 //=> ../..some/file/path/file-name.txt
