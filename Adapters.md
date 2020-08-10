@@ -63,7 +63,7 @@ For more details see [MySQL connection options](https://github.com/mysqljs/mysql
 <summary>MongoDB</summary>
 <br/>
 
-MongoDB connection syntax is mostly compatible with this library (see [Compatibility](https://github.com/vitaly-t/connection-string/wiki/Compatibility)).
+MongoDB connection syntax is fully compatible with this library.
 You can also use this library for injecting default values, or to access connection parameters.
 
 ```ts
@@ -73,9 +73,8 @@ function get_MongoDB_connection() {
     // we can set defaults for the missing parameters here:
     cs.setDefaults({ user: 'def-user', password: 'def-password', /* etc...*/ });
 
-    // MongoDB supports unusual "mongodb+srv" syntax for the protocol, rather than
-    // the standard "mongodb:srv", so we use "+" for all spaces, for compatibility:
-    return cs.toString({plusForSpace: true});
+    // Return full connection string:
+    return cs.toString();
 }
 ```
 
