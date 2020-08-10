@@ -1,7 +1,6 @@
 The URL spec extends on [RFC 3986](https://www.ietf.org/rfc/rfc3986.txt), by adding the following:
 
 * Multiple-hosts support, in the form of `hostA:123,hostB:456,hostC:789`
-* Supports Unicode symbols and sub-protocols within the `protocol` section
 * Fully optional syntax, allows any section of the URL on its own
 
 See also:
