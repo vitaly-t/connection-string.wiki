@@ -33,7 +33,7 @@ const cs = new ConnectionString('protocol-file:///some/file/path/file-name.txt')
 
 // cs.protocol = 'protocol-file'
 
-const [protocol, ext] = cs.protocol?.split('-'); // split protocol from extension
+const [protocol, ext] = cs.protocol?.split('-') ?? []; // split protocol from extension
 
 if(ext === 'file') {
     console.log(cs.path?.join('/'));
