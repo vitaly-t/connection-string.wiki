@@ -1,4 +1,5 @@
 * [Is there a simpler way to access the first host name + port?](#is-there-a-simpler-way-to-access-the-first-host-name--port)
+* [How to get the full host name properly?](#how-to-get-the-full-host-name-properly)
 * [How to use a file path in URL directly?](#how-to-use-a-file-path-in-url-directly)
 * [How can I specify a Unix-socket host?](#how-can-i-specify-a-unix-socket-host)
 * [How to access user name + password as URL-encoded?](#how-to-access-user-name--password-as-url-encoded)
@@ -21,6 +22,21 @@ const type = cs.type; // = cs.hosts?.[0].type;
 ```
 
 ---
+
+#### How to get the full host name properly?
+
+When `hosts` is set, each element in the array is an object that has method `toString`, to generate the full host name:
+
+```ts
+const cs = new ConnectionString('test://first,second:123');
+
+const firstHost = cs.hosts?.[0].toString(); // = first
+const secondHost = cs.hosts?.[1].toString(); // = second:123
+```
+
+Do not something like `${cs.hostname}:${cs.port}`, which would incorrectly produce `first:undefined`.
+
+See also the options that method `toString` can accept.
 
 #### How to use a file path in URL directly?
 
