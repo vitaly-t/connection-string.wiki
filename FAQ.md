@@ -36,7 +36,7 @@ const secondHost = cs.hosts?.[1]?.toString(); // = second:123
 
 Do not use something like `${cs.hostname}:${cs.port}`, which would incorrectly produce `first:undefined`.
 
-See also the options that method `toString` can accept.
+See also the [encoding options](https://github.com/vitaly-t/connection-string/blob/master/src/types.ts#L8) that method `toString` can accept.
 
 #### How to use a file path in URL directly?
 
