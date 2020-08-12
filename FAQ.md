@@ -30,8 +30,8 @@ When `hosts` is set, each element in the array is an object that has method `toS
 ```ts
 const cs = new ConnectionString('test://first,second:123');
 
-const firstHost = cs.hosts?.[0]?.toString(); // = first
-const secondHost = cs.hosts?.[1]?.toString(); // = second:123
+const firstHost = cs.hosts?.[0].toString(); // = first
+const secondHost = cs.hosts?.[1].toString(); // = second:123
 ```
 
 Do not use something like `${cs.hostname}:${cs.port}`, which would incorrectly produce `first:undefined`.
