@@ -30,7 +30,7 @@ When `hosts` is set, each element in the array is an object that has method `toS
 ```ts
 const cs = new ConnectionString('test://first,second:123');
 
-const firstHost = cs.hosts?.[0].toString(); // = cs.host = first
+const firstHost = cs.hosts?.[0].toString(); // = first = cs.host
 
 const secondHost = cs.hosts?.[1].toString(); // = second:123
 ```
