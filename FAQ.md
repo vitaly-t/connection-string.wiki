@@ -8,7 +8,7 @@
 
 #### How to use special symbols for user name or password?
 
-Both user name and password need to be URL-encoded. When in doubt, just run this:
+User name, password, path or parameter names - all need to be URL-encoded. When in doubt, just run this:
 
 ```js
 console.log(encodeURIComponent('my-password'));
@@ -23,6 +23,8 @@ Most popular special symbols that need to be encoded:
 * `?` = `%3F`
 * `+` = `%2B`
 * `=` = `%3D`
+* `,` = `%2C`
+* `/` = `%2F`
 
 Other special symbols, such as `~` or `$`, for example, can be, but do not need to be encoded.
 
