@@ -16,9 +16,13 @@ console.log(encodeURIComponent('my-password'));
 
 Most popular special symbols that need to be encoded:
 
-* `#` - `%23`
-* `@` - `%40`
-
+* `#` = `%23`
+* `@` = `%40`
+* `%` = `%25`
+* `^` = `%5E`
+* `?` = `%3F`
+* `+` = `%2B`
+* `=` = `%3D`
 
 #### Is there a simpler way to access the first host name + port?
 
