@@ -1,9 +1,24 @@
+* [How to use special symbols for user name or password?](#how-to-use-special-symbols-for-user-name-or-password)
 * [Is there a simpler way to access the first host name + port?](#is-there-a-simpler-way-to-access-the-first-host-name--port)
 * [How to get the full host name properly?](#how-to-get-the-full-host-name-properly)
 * [How to use a file path in URL directly?](#how-to-use-a-file-path-in-url-directly)
 * [How can I specify a Unix-socket host?](#how-can-i-specify-a-unix-socket-host)
 * [How to access user name + password as URL-encoded?](#how-to-access-user-name--password-as-url-encoded)
 * [Can I pass in a complex type as a URL parameter?](#can-i-pass-in-a-complex-type-as-a-url-parameter)
+
+#### How to use special symbols for user name or password?
+
+Both user name and password need to be URL-encoded. When in doubt, just run this:
+
+```js
+console.log(encodeURIComponent('my-password'));
+```
+
+Most popular special symbols that need to be encoded:
+
+* `#` - `%23`
+* `@` - `%40`
+
 
 #### Is there a simpler way to access the first host name + port?
 
