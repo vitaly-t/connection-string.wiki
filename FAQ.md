@@ -24,6 +24,8 @@ Most popular special symbols that need to be encoded:
 * `+` = `%2B`
 * `=` = `%3D`
 
+Special symbols such as `~` or `$`, for example, can be but do not need to be encoded.
+
 #### Is there a simpler way to access the first host name + port?
 
 The library supports `hostname`, `port` + `type` for that, as documented within [Virtual Properties].
