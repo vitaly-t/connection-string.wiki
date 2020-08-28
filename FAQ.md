@@ -8,7 +8,7 @@
 
 #### How to use special symbols for user name or password?
 
-User name, password, path or parameter names - all need to be URL-encoded. When in doubt, just run this:
+User name, password, path or parameters - all need to be URL-encoded. When in doubt, just run this:
 
 ```js
 console.log(encodeURIComponent('my-password'));
