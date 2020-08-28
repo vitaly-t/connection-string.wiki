@@ -14,7 +14,7 @@ User name, password, path or parameter names - all need to be URL-encoded. When 
 console.log(encodeURIComponent('my-password'));
 ```
 
-Most popular special symbols that need to be encoded:
+Some popular special symbols that need to be encoded:
 
 * `#` = `%23`
 * `@` = `%40`
