@@ -26,7 +26,7 @@ Some popular special symbols that need to be encoded:
 * `,` = `%2C`
 * `/` = `%2F`
 * `<` = `%3C`
-* `>` = `%3E
+* `>` = `%3E`
 
 Other special symbols, such as `~` or `$`, for example, can be, but do not need to be encoded.
 
