@@ -168,7 +168,7 @@ s2.params.value[1] = Boolean(s2.params.value[1]); // for boolean
 s2.params.value[3] = JSON.parse(s2.params.value[3]); // for JSON-object
 
 console.log(s2.params.value);
-//=> ['123', 'true', 'hello', {hi: 'there'}]
+//=> [123, true, 'hello', {hi: 'there'}]
 ```
 
 [Virtual Properties]:https://github.com/vitaly-t/connection-string#virtual-properties
