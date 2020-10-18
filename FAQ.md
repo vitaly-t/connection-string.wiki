@@ -167,7 +167,7 @@ s2.params.value[0] = Number(s2.params.value[0]); // for number
 s2.params.value[1] = Boolean(s2.params.value[1]); // for boolean
 s2.params.value[3] = JSON.parse(s2.params.value[3]); // for JSON-object
 
-console.log(s2.params);
+console.log(s2.params.value);
 //=> ['123', 'true', 'hello', {hi: 'there'}]
 ```
 
