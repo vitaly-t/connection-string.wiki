@@ -157,13 +157,18 @@ const s1 = new ConnectionString('test://', {
 });
 
 const connection = s1.toString();
-//=> test://?value=%5B123%2Ctrue%2C%22hello%22%2C%7B%22hi%22%3A%22there%22%7D%5D
+//=> test://?value=123,true,hello,%7B%22hi%22%3A%22there%22%7D
 
 // the reverse operation:
 const s2 = new ConnectionString(connection);
 
-JSON.parse(s2.params?.value);
-//=> [123, true, 'hello', {hi: 'there'}]
+// parsing all the values to their original type:
+s2.params.value[0] = Number(s2.params.value[0]); // for number
+s2.params.value[1] = Boolean(s2.params.value[1]); // for boolean
+s2.params.value[3] = JSON.parse(s2.params.value[3]); // for JSON-object
+
+console.log(s2.params);
+//=> ['123', 'true', 'hello', {hi: 'there'}]
 ```
 
 [Virtual Properties]:https://github.com/vitaly-t/connection-string#virtual-properties
