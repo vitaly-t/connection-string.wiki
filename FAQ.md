@@ -35,18 +35,20 @@ Note that all non-Latin letters need to be encoded.
 
 #### Is there a simpler way to access the first host name + port?
 
-The library supports `hostname`, `port` + `type` for that, as documented within [Virtual Properties].
+The library supports `host`, `hostname`, `port` + `type` for that, as documented within [Virtual Properties].
 
 ```ts
 // when supporting multiple hosts:
-const host = cs.hosts?.[0].name;
+const host = cs.hosts?.[0].toString();
+const hostname = cs.hosts?.[0].name;
 const port = cs.hosts?.[0].port;
 const type = cs.hosts?.[0].type;
 
 // when supporting only one host, the above code can be simplified to this:
-const host = cs.hostname; // = cs.hosts?.[0].name;
-const port = cs.port; // = cs.hosts?.[0].port;
-const type = cs.type; // = cs.hosts?.[0].type;
+const host = cs.host; // = cs.hosts?.[0].toString()
+const hostname = cs.hostname; // = cs.hosts?.[0].name
+const port = cs.port; // = cs.hosts?.[0].port
+const type = cs.type; // = cs.hosts?.[0].type
 ```
 
 ---
