@@ -5,6 +5,7 @@
 * [How can I specify a Unix-socket host?](#how-can-i-specify-a-unix-socket-host)
 * [How to access user name + password as URL-encoded?](#how-to-access-user-name--password-as-url-encoded)
 * [Can I pass in a complex type as a URL parameter?](#can-i-pass-in-a-complex-type-as-a-url-parameter)
+* [How to pass arrays of values?](#how-to-pass-arrays-of-values)
 
 #### How to use special symbols for user name or password?
 
@@ -172,5 +173,41 @@ s2.params.value[3] = JSON.parse(s2.params.value[3]); // for JSON-object
 console.log(s2.params.value);
 //=> [123, true, 'hello', {hi: 'there'}]
 ```
+
+#### How to pass arrays of values?
+
+The library supports standard comma-separated list of values that you can assign to a parameter,
+which automatically turns the property into an array of the corresponding values:
+
+```ts
+const cs = new ConnectionString('?val=one,two');
+
+//=> { params: { val: [ 'one', 'two' ] } }
+```
+
+And it also supports repeated-parameter syntax, accumulating all values into parameter-array:
+
+```ts
+const cs = new ConnectionString('?val=one,two&val=three,four');
+
+//=> { params: { val: [ 'one', 'two', 'three', 'four' ] } }
+```
+
+The syntax is symmetric, which means that setting `params: {val: [1, 2, 3]}` in the connection will serialize it
+into a comma-separated list:
+
+```ts
+const cs = new ConnectionString('', {
+    params: {
+        val: [1, 2, 3]
+    }
+});
+
+console.log(cs.toString());
+//=> ?val=1,2,3
+```
+
+Note that if your text-values contain commas, those need to be encoded as `%2C`, to avoid being mistaken for
+value separators.
 
 [Virtual Properties]:https://github.com/vitaly-t/connection-string#virtual-properties
