@@ -193,7 +193,7 @@ const cs = new ConnectionString('?val=one,two&val=three,four');
 //=> { params: { val: [ 'one', 'two', 'three', 'four' ] } }
 ```
 
-The syntax is symmetric, which means that setting `params: {val: [1, 2, 3]}` in the connection will serialize it
+The syntax is symmetric, which means that setting `params: {val: [1, 2, 3]}` in the connection object will serialize it
 into a comma-separated list:
 
 ```ts
