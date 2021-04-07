@@ -46,10 +46,10 @@ const port = cs.hosts?.[0].port;
 const type = cs.hosts?.[0].type;
 
 // when supporting only one host, the above code can be simplified to this:
-const host = cs.host; // = cs.hosts?.[0].toString()
-const hostname = cs.hostname; // = cs.hosts?.[0].name
-const port = cs.port; // = cs.hosts?.[0].port
-const type = cs.type; // = cs.hosts?.[0].type
+const {host} = cs; // = cs.hosts?.[0].toString()
+const {hostname} = cs; // = cs.hosts?.[0].name
+const {port} = cs; // = cs.hosts?.[0].port
+const {type} = cs; // = cs.hosts?.[0].type
 ```
 
 ---
